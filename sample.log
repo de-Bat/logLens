@@ -1,0 +1,1000 @@
+[2026-03-12T09:56:12.818Z] , [WARN],  [sys-thread-19],  AuthService - File doc_89.pdf uploaded successfully
+[2026-03-12T09:57:12.818Z] , [WARN],  [sys-thread-1],  AuthService - Failed login attempt for user bob from 172.16.0.2
+[2026-03-12T09:58:12.818Z] , [INFO],  [sys-thread-10],  API - File doc_77.pdf uploaded successfully
+[2026-03-12T09:59:12.818Z] , [INFO],  [sys-thread-2],  API - Database connection lost after 356ms
+[2026-03-12T10:00:12.818Z] , [WARN],  [sys-thread-19],  Storage - User system logged in from 192.168.1.1
+[2026-03-12T10:01:12.818Z] , [ERROR],  [sys-thread-11],  API - Database connection lost after 482ms
+[2026-03-12T10:02:12.818Z] , [INFO],  [sys-thread-17],  PaymentGateway - Database connection retry after 348ms
+[2026-03-12T10:03:12.818Z] , [INFO],  [sys-thread-7],  API - Timeout while calling external API Twilio
+[2026-03-12T10:04:12.818Z] , [ERROR],  [sys-thread-17],  API - File doc_47.pdf uploaded successfully
+[2026-03-12T10:05:12.818Z] , [ERROR],  [sys-thread-17],  DB - User admin logged in from 192.168.1.1
+[2026-03-12T10:06:12.818Z] , [WARN],  [sys-thread-15],  PaymentGateway - User unknown logged in from 172.16.0.2
+[2026-03-12T10:07:12.818Z] , [INFO],  [sys-thread-8],  DB - Database connection established after 367ms
+[2026-03-12T10:08:12.818Z] , [WARN],  [sys-thread-17],  DB - Timeout while calling external API Stripe
+[2026-03-12T10:09:12.818Z] , [ERROR],  [sys-thread-7],  PaymentGateway - File doc_69.pdf uploaded successfully
+[2026-03-12T10:10:12.818Z] , [INFO],  [sys-thread-2],  Storage - Timeout while calling external API AWS
+[2026-03-12T10:11:12.818Z] , [INFO],  [sys-thread-16],  Storage - Database connection established after 231ms
+[2026-03-12T10:12:12.818Z] , [INFO],  [sys-thread-13],  Storage - Database connection retry after 260ms
+[2026-03-12T10:13:12.818Z] , [WARN],  [sys-thread-20],  PaymentGateway - Database connection established after 136ms
+[2026-03-12T10:14:12.818Z] , [INFO],  [sys-thread-4],  API - Timeout while calling external API AWS
+[2026-03-12T10:15:12.818Z] , [INFO],  [sys-thread-7],  AuthService - File doc_35.pdf uploaded successfully
+[2026-03-12T10:16:12.818Z] , [INFO],  [sys-thread-13],  PaymentGateway - Processing payment TXN-6491 for amount $1409
+[2026-03-12T10:17:12.818Z] , [WARN],  [sys-thread-1],  DB - Timeout while calling external API SendGrid
+[2026-03-12T10:18:12.818Z] , [WARN],  [sys-thread-2],  DB - Processing payment TXN-5403 for amount $3910
+[2026-03-12T10:19:12.818Z] , [ERROR],  [sys-thread-3],  DB - Timeout while calling external API Stripe
+[2026-03-12T10:20:12.818Z] , [INFO],  [sys-thread-9],  AuthService - Failed login attempt for user bob from 192.168.1.1
+[2026-03-12T10:21:12.818Z] , [INFO],  [sys-thread-20],  PaymentGateway - File doc_3.pdf uploaded successfully
+[2026-03-12T10:22:12.818Z] , [WARN],  [sys-thread-5],  AuthService - Processing payment TXN-5297 for amount $4670
+[2026-03-12T10:23:12.818Z] , [INFO],  [sys-thread-5],  DB - Database connection lost after 381ms
+[2026-03-12T10:24:12.818Z] , [INFO],  [sys-thread-1],  API - Timeout while calling external API SendGrid
+[2026-03-12T10:25:12.818Z] , [INFO],  [sys-thread-3],  Storage - Failed login attempt for user unknown from 10.0.0.5
+[2026-03-12T10:26:12.818Z] , [INFO],  [sys-thread-2],  PaymentGateway - Processing payment TXN-2883 for amount $2017
+[2026-03-12T10:27:12.818Z] , [INFO],  [sys-thread-12],  API - Database connection lost after 28ms
+[2026-03-12T10:28:12.818Z] , [INFO],  [sys-thread-3],  PaymentGateway - User alice logged in from 8.8.8.8
+[2026-03-12T10:29:12.818Z] , [ERROR],  [sys-thread-12],  AuthService - Failed login attempt for user alice from 10.0.0.5
+[2026-03-12T10:30:12.818Z] , [INFO],  [sys-thread-12],  Storage - Timeout while calling external API Twilio
+[2026-03-12T10:31:12.818Z] , [ERROR],  [sys-thread-2],  DB - Database connection lost after 386ms
+[2026-03-12T10:32:12.818Z] , [WARN],  [sys-thread-19],  AuthService - User alice logged in from 10.0.0.5
+[2026-03-12T10:33:12.818Z] , [INFO],  [sys-thread-2],  API - Processing payment TXN-9716 for amount $3965
+[2026-03-12T10:34:12.818Z] , [WARN],  [sys-thread-15],  API - Database connection established after 46ms
+[2026-03-12T10:35:12.818Z] , [INFO],  [sys-thread-13],  DB - Timeout while calling external API Twilio
+[2026-03-12T10:36:12.818Z] , [INFO],  [sys-thread-14],  DB - Failed login attempt for user bob from 172.16.0.2
+[2026-03-12T10:37:12.818Z] , [INFO],  [sys-thread-6],  Storage - Database connection lost after 259ms
+[2026-03-12T10:38:12.818Z] , [WARN],  [sys-thread-19],  Storage - Timeout while calling external API Stripe
+[2026-03-12T10:39:12.818Z] , [INFO],  [sys-thread-6],  API - File doc_30.pdf uploaded successfully
+[2026-03-12T10:40:12.818Z] , [WARN],  [sys-thread-7],  PaymentGateway - Failed login attempt for user system from 8.8.8.8
+[2026-03-12T10:41:12.818Z] , [ERROR],  [sys-thread-16],  API - File doc_67.pdf uploaded successfully
+[2026-03-12T10:42:12.818Z] , [ERROR],  [sys-thread-9],  DB - User unknown logged in from 8.8.8.8
+[2026-03-12T10:43:12.818Z] , [WARN],  [sys-thread-2],  DB - Failed login attempt for user admin from 8.8.8.8
+[2026-03-12T10:44:12.818Z] , [INFO],  [sys-thread-4],  Storage - User admin logged in from 8.8.8.8
+[2026-03-12T10:45:12.818Z] , [INFO],  [sys-thread-3],  PaymentGateway - Database connection retry after 132ms
+[2026-03-12T10:46:12.818Z] , [INFO],  [sys-thread-7],  PaymentGateway - Failed login attempt for user alice from 172.16.0.2
+[2026-03-12T10:47:12.818Z] , [INFO],  [sys-thread-20],  API - Database connection established after 178ms
+[2026-03-12T10:48:12.818Z] , [ERROR],  [sys-thread-5],  AuthService - File doc_30.pdf uploaded successfully
+[2026-03-12T10:49:12.818Z] , [INFO],  [sys-thread-20],  DB - Database connection established after 206ms
+[2026-03-12T10:50:12.818Z] , [INFO],  [sys-thread-16],  PaymentGateway - Failed login attempt for user system from 172.16.0.2
+[2026-03-12T10:51:12.818Z] , [INFO],  [sys-thread-17],  PaymentGateway - Processing payment TXN-6544 for amount $4278
+[2026-03-12T10:52:12.818Z] , [INFO],  [sys-thread-3],  Storage - Timeout while calling external API Twilio
+[2026-03-12T10:53:12.818Z] , [INFO],  [sys-thread-6],  AuthService - File doc_52.pdf uploaded successfully
+[2026-03-12T10:54:12.818Z] , [ERROR],  [sys-thread-20],  Storage - Database connection lost after 244ms
+[2026-03-12T10:55:12.818Z] , [INFO],  [sys-thread-5],  DB - File doc_62.pdf uploaded successfully
+[2026-03-12T10:56:12.818Z] , [WARN],  [sys-thread-18],  PaymentGateway - User admin logged in from 172.16.0.2
+[2026-03-12T10:57:12.818Z] , [INFO],  [sys-thread-14],  AuthService - Timeout while calling external API AWS
+[2026-03-12T10:58:12.818Z] , [INFO],  [sys-thread-15],  DB - File doc_8.pdf uploaded successfully
+[2026-03-12T10:59:12.818Z] , [WARN],  [sys-thread-7],  PaymentGateway - Failed login attempt for user system from 8.8.8.8
+[2026-03-12T11:00:12.818Z] , [INFO],  [sys-thread-19],  AuthService - Processing payment TXN-9506 for amount $2500
+[2026-03-12T11:01:12.818Z] , [ERROR],  [sys-thread-7],  AuthService - Database connection established after 50ms
+[2026-03-12T11:02:12.818Z] , [ERROR],  [sys-thread-10],  Storage - Failed login attempt for user alice from 10.0.0.5
+[2026-03-12T11:03:12.818Z] , [INFO],  [sys-thread-9],  Storage - User bob logged in from 8.8.8.8
+[2026-03-12T11:04:12.818Z] , [INFO],  [sys-thread-12],  PaymentGateway - Database connection lost after 452ms
+[2026-03-12T11:05:12.818Z] , [ERROR],  [sys-thread-15],  Storage - Database connection established after 187ms
+[2026-03-12T11:06:12.818Z] , [ERROR],  [sys-thread-8],  PaymentGateway - Timeout while calling external API Stripe
+[2026-03-12T11:07:12.818Z] , [INFO],  [sys-thread-14],  Storage - Failed login attempt for user system from 8.8.8.8
+[2026-03-12T11:08:12.818Z] , [INFO],  [sys-thread-7],  AuthService - Failed login attempt for user unknown from 192.168.1.1
+[2026-03-12T11:09:12.818Z] , [INFO],  [sys-thread-6],  AuthService - Database connection established after 336ms
+[2026-03-12T11:10:12.818Z] , [INFO],  [sys-thread-4],  AuthService - Database connection retry after 448ms
+[2026-03-12T11:11:12.818Z] , [INFO],  [sys-thread-9],  Storage - User alice logged in from 172.16.0.2
+[2026-03-12T11:12:12.818Z] , [WARN],  [sys-thread-2],  DB - File doc_58.pdf uploaded successfully
+[2026-03-12T11:13:12.818Z] , [INFO],  [sys-thread-16],  Storage - Failed login attempt for user system from 8.8.8.8
+[2026-03-12T11:14:12.818Z] , [INFO],  [sys-thread-1],  DB - User admin logged in from 8.8.8.8
+[2026-03-12T11:15:12.818Z] , [INFO],  [sys-thread-17],  DB - Database connection established after 87ms
+[2026-03-12T11:16:12.818Z] , [INFO],  [sys-thread-6],  PaymentGateway - Processing payment TXN-6806 for amount $4758
+[2026-03-12T11:17:12.818Z] , [INFO],  [sys-thread-10],  PaymentGateway - Database connection established after 74ms
+[2026-03-12T11:18:12.818Z] , [INFO],  [sys-thread-6],  AuthService - Processing payment TXN-1834 for amount $782
+[2026-03-12T11:19:12.818Z] , [INFO],  [sys-thread-2],  Storage - Processing payment TXN-2172 for amount $1433
+[2026-03-12T11:20:12.818Z] , [INFO],  [sys-thread-4],  PaymentGateway - File doc_98.pdf uploaded successfully
+[2026-03-12T11:21:12.818Z] , [INFO],  [sys-thread-1],  API - User bob logged in from 10.0.0.5
+[2026-03-12T11:22:12.818Z] , [WARN],  [sys-thread-2],  AuthService - User admin logged in from 8.8.8.8
+[2026-03-12T11:23:12.818Z] , [ERROR],  [sys-thread-3],  AuthService - Processing payment TXN-1702 for amount $2104
+[2026-03-12T11:24:12.818Z] , [INFO],  [sys-thread-9],  DB - File doc_39.pdf uploaded successfully
+[2026-03-12T11:25:12.818Z] , [INFO],  [sys-thread-16],  API - Database connection established after 268ms
+[2026-03-12T11:26:12.818Z] , [INFO],  [sys-thread-11],  AuthService - Timeout while calling external API Twilio
+[2026-03-12T11:27:12.818Z] , [INFO],  [sys-thread-14],  AuthService - Database connection lost after 193ms
+[2026-03-12T11:28:12.818Z] , [INFO],  [sys-thread-9],  PaymentGateway - User unknown logged in from 172.16.0.2
+[2026-03-12T11:29:12.818Z] , [ERROR],  [sys-thread-12],  DB - Failed login attempt for user bob from 10.0.0.5
+[2026-03-12T11:30:12.818Z] , [INFO],  [sys-thread-3],  API - File doc_42.pdf uploaded successfully
+[2026-03-12T11:31:12.818Z] , [INFO],  [sys-thread-17],  API - User system logged in from 10.0.0.5
+[2026-03-12T11:32:12.818Z] , [WARN],  [sys-thread-10],  AuthService - Database connection established after 371ms
+[2026-03-12T11:33:12.818Z] , [INFO],  [sys-thread-8],  AuthService - Timeout while calling external API Twilio
+[2026-03-12T11:34:12.818Z] , [INFO],  [sys-thread-5],  AuthService - Timeout while calling external API AWS
+[2026-03-12T11:35:12.818Z] , [INFO],  [sys-thread-6],  DB - Timeout while calling external API Stripe
+[2026-03-12T11:36:12.818Z] , [WARN],  [sys-thread-2],  Storage - Processing payment TXN-7385 for amount $100
+[2026-03-12T11:37:12.818Z] , [INFO],  [sys-thread-5],  DB - User admin logged in from 10.0.0.5
+[2026-03-12T11:38:12.818Z] , [INFO],  [sys-thread-9],  PaymentGateway - File doc_85.pdf uploaded successfully
+[2026-03-12T11:39:12.818Z] , [WARN],  [sys-thread-6],  PaymentGateway - User alice logged in from 192.168.1.1
+[2026-03-12T11:40:12.818Z] , [WARN],  [sys-thread-1],  API - File doc_13.pdf uploaded successfully
+[2026-03-12T11:41:12.818Z] , [ERROR],  [sys-thread-8],  PaymentGateway - Timeout while calling external API Stripe
+[2026-03-12T11:42:12.818Z] , [WARN],  [sys-thread-15],  Storage - Failed login attempt for user bob from 192.168.1.1
+[2026-03-12T11:43:12.818Z] , [WARN],  [sys-thread-11],  API - File doc_34.pdf uploaded successfully
+[2026-03-12T11:44:12.818Z] , [ERROR],  [sys-thread-1],  AuthService - Database connection lost after 446ms
+[2026-03-12T11:45:12.818Z] , [ERROR],  [sys-thread-4],  Storage - File doc_8.pdf uploaded successfully
+[2026-03-12T11:46:12.818Z] , [INFO],  [sys-thread-10],  API - User admin logged in from 192.168.1.1
+[2026-03-12T11:47:12.818Z] , [INFO],  [sys-thread-19],  PaymentGateway - Processing payment TXN-9191 for amount $794
+[2026-03-12T11:48:12.818Z] , [INFO],  [sys-thread-20],  AuthService - User system logged in from 192.168.1.1
+[2026-03-12T11:49:12.818Z] , [ERROR],  [sys-thread-10],  PaymentGateway - Timeout while calling external API Twilio
+[2026-03-12T11:50:12.818Z] , [ERROR],  [sys-thread-14],  PaymentGateway - Processing payment TXN-4732 for amount $2587
+[2026-03-12T11:51:12.818Z] , [INFO],  [sys-thread-6],  API - File doc_42.pdf uploaded successfully
+[2026-03-12T11:52:12.818Z] , [WARN],  [sys-thread-4],  Storage - Timeout while calling external API AWS
+[2026-03-12T11:53:12.818Z] , [INFO],  [sys-thread-10],  AuthService - Failed login attempt for user admin from 172.16.0.2
+[2026-03-12T11:54:12.818Z] , [INFO],  [sys-thread-2],  PaymentGateway - Timeout while calling external API Twilio
+[2026-03-12T11:55:12.818Z] , [WARN],  [sys-thread-18],  AuthService - Timeout while calling external API AWS
+[2026-03-12T11:56:12.818Z] , [WARN],  [sys-thread-11],  DB - Timeout while calling external API Stripe
+[2026-03-12T11:57:12.818Z] , [INFO],  [sys-thread-12],  PaymentGateway - File doc_71.pdf uploaded successfully
+[2026-03-12T11:58:12.818Z] , [ERROR],  [sys-thread-13],  AuthService - Processing payment TXN-5357 for amount $2499
+[2026-03-12T11:59:12.818Z] , [INFO],  [sys-thread-1],  API - Timeout while calling external API Twilio
+[2026-03-12T12:00:12.818Z] , [INFO],  [sys-thread-17],  PaymentGateway - Database connection retry after 261ms
+[2026-03-12T12:01:12.818Z] , [WARN],  [sys-thread-9],  API - Processing payment TXN-7659 for amount $2751
+[2026-03-12T12:02:12.818Z] , [WARN],  [sys-thread-11],  PaymentGateway - Database connection retry after 189ms
+[2026-03-12T12:03:12.818Z] , [INFO],  [sys-thread-15],  PaymentGateway - User alice logged in from 10.0.0.5
+[2026-03-12T12:04:12.818Z] , [INFO],  [sys-thread-20],  Storage - Processing payment TXN-1982 for amount $2960
+[2026-03-12T12:05:12.818Z] , [INFO],  [sys-thread-15],  API - Database connection lost after 30ms
+[2026-03-12T12:06:12.818Z] , [INFO],  [sys-thread-19],  AuthService - Database connection established after 365ms
+[2026-03-12T12:07:12.818Z] , [ERROR],  [sys-thread-16],  API - Timeout while calling external API SendGrid
+[2026-03-12T12:08:12.818Z] , [INFO],  [sys-thread-20],  AuthService - Processing payment TXN-7846 for amount $1011
+[2026-03-12T12:09:12.818Z] , [INFO],  [sys-thread-4],  API - Processing payment TXN-2018 for amount $3659
+[2026-03-12T12:10:12.818Z] , [INFO],  [sys-thread-17],  API - User alice logged in from 10.0.0.5
+[2026-03-12T12:11:12.818Z] , [WARN],  [sys-thread-8],  PaymentGateway - Timeout while calling external API Stripe
+[2026-03-12T12:12:12.818Z] , [WARN],  [sys-thread-1],  Storage - Processing payment TXN-5300 for amount $2595
+[2026-03-12T12:13:12.818Z] , [INFO],  [sys-thread-7],  AuthService - File doc_100.pdf uploaded successfully
+[2026-03-12T12:14:12.818Z] , [ERROR],  [sys-thread-20],  AuthService - User admin logged in from 8.8.8.8
+[2026-03-12T12:15:12.818Z] , [INFO],  [sys-thread-1],  API - User alice logged in from 192.168.1.1
+[2026-03-12T12:16:12.818Z] , [ERROR],  [sys-thread-20],  Storage - File doc_83.pdf uploaded successfully
+[2026-03-12T12:17:12.818Z] , [INFO],  [sys-thread-5],  PaymentGateway - User admin logged in from 10.0.0.5
+[2026-03-12T12:18:12.818Z] , [INFO],  [sys-thread-14],  PaymentGateway - File doc_23.pdf uploaded successfully
+[2026-03-12T12:19:12.818Z] , [INFO],  [sys-thread-19],  PaymentGateway - Processing payment TXN-5343 for amount $1702
+[2026-03-12T12:20:12.818Z] , [INFO],  [sys-thread-7],  AuthService - Timeout while calling external API AWS
+[2026-03-12T12:21:12.818Z] , [INFO],  [sys-thread-10],  API - Database connection retry after 363ms
+[2026-03-12T12:22:12.818Z] , [INFO],  [sys-thread-10],  PaymentGateway - File doc_45.pdf uploaded successfully
+[2026-03-12T12:23:12.818Z] , [INFO],  [sys-thread-2],  AuthService - Failed login attempt for user unknown from 8.8.8.8
+[2026-03-12T12:24:12.818Z] , [WARN],  [sys-thread-7],  AuthService - Database connection retry after 30ms
+[2026-03-12T12:25:12.818Z] , [INFO],  [sys-thread-3],  DB - Timeout while calling external API Stripe
+[2026-03-12T12:26:12.818Z] , [INFO],  [sys-thread-9],  API - Timeout while calling external API SendGrid
+[2026-03-12T12:27:12.818Z] , [INFO],  [sys-thread-5],  API - File doc_48.pdf uploaded successfully
+[2026-03-12T12:28:12.818Z] , [ERROR],  [sys-thread-7],  Storage - Timeout while calling external API SendGrid
+[2026-03-12T12:29:12.818Z] , [WARN],  [sys-thread-19],  Storage - Processing payment TXN-9570 for amount $147
+[2026-03-12T12:30:12.818Z] , [INFO],  [sys-thread-19],  Storage - Failed login attempt for user unknown from 10.0.0.5
+[2026-03-12T12:31:12.818Z] , [INFO],  [sys-thread-2],  API - Timeout while calling external API SendGrid
+[2026-03-12T12:32:12.818Z] , [INFO],  [sys-thread-10],  AuthService - Processing payment TXN-6754 for amount $4307
+[2026-03-12T12:33:12.818Z] , [ERROR],  [sys-thread-19],  PaymentGateway - Failed login attempt for user bob from 172.16.0.2
+[2026-03-12T12:34:12.818Z] , [INFO],  [sys-thread-7],  DB - Processing payment TXN-1829 for amount $3344
+[2026-03-12T12:35:12.818Z] , [INFO],  [sys-thread-16],  API - Processing payment TXN-2541 for amount $3680
+[2026-03-12T12:36:12.818Z] , [ERROR],  [sys-thread-19],  AuthService - Database connection lost after 272ms
+[2026-03-12T12:37:12.818Z] , [ERROR],  [sys-thread-2],  DB - Processing payment TXN-9982 for amount $1343
+[2026-03-12T12:38:12.818Z] , [WARN],  [sys-thread-6],  API - Processing payment TXN-7938 for amount $2110
+[2026-03-12T12:39:12.818Z] , [INFO],  [sys-thread-4],  Storage - Database connection retry after 120ms
+[2026-03-12T12:40:12.818Z] , [ERROR],  [sys-thread-2],  Storage - File doc_91.pdf uploaded successfully
+[2026-03-12T12:41:12.818Z] , [WARN],  [sys-thread-1],  PaymentGateway - Database connection lost after 40ms
+[2026-03-12T12:42:12.818Z] , [INFO],  [sys-thread-8],  API - Failed login attempt for user alice from 192.168.1.1
+[2026-03-12T12:43:12.818Z] , [WARN],  [sys-thread-10],  API - Failed login attempt for user bob from 8.8.8.8
+[2026-03-12T12:44:12.818Z] , [INFO],  [sys-thread-10],  DB - Processing payment TXN-9847 for amount $2133
+[2026-03-12T12:45:12.818Z] , [INFO],  [sys-thread-16],  DB - Failed login attempt for user admin from 172.16.0.2
+[2026-03-12T12:46:12.818Z] , [INFO],  [sys-thread-5],  API - User admin logged in from 8.8.8.8
+[2026-03-12T12:47:12.818Z] , [INFO],  [sys-thread-15],  PaymentGateway - User alice logged in from 8.8.8.8
+[2026-03-12T12:48:12.818Z] , [ERROR],  [sys-thread-1],  AuthService - User bob logged in from 192.168.1.1
+[2026-03-12T12:49:12.818Z] , [INFO],  [sys-thread-10],  PaymentGateway - Timeout while calling external API AWS
+[2026-03-12T12:50:12.818Z] , [INFO],  [sys-thread-20],  DB - Database connection retry after 421ms
+[2026-03-12T12:51:12.818Z] , [INFO],  [sys-thread-20],  AuthService - Processing payment TXN-6780 for amount $1646
+[2026-03-12T12:52:12.818Z] , [ERROR],  [sys-thread-12],  API - Failed login attempt for user admin from 10.0.0.5
+[2026-03-12T12:53:12.818Z] , [INFO],  [sys-thread-2],  PaymentGateway - Timeout while calling external API AWS
+[2026-03-12T12:54:12.818Z] , [ERROR],  [sys-thread-5],  Storage - Timeout while calling external API AWS
+[2026-03-12T12:55:12.818Z] , [INFO],  [sys-thread-20],  DB - Timeout while calling external API SendGrid
+[2026-03-12T12:56:12.818Z] , [ERROR],  [sys-thread-13],  Storage - Failed login attempt for user admin from 10.0.0.5
+[2026-03-12T12:57:12.818Z] , [ERROR],  [sys-thread-1],  PaymentGateway - Failed login attempt for user system from 8.8.8.8
+[2026-03-12T12:58:12.818Z] , [ERROR],  [sys-thread-11],  PaymentGateway - Processing payment TXN-8927 for amount $2066
+[2026-03-12T12:59:12.818Z] , [WARN],  [sys-thread-9],  API - User system logged in from 8.8.8.8
+[2026-03-12T13:00:12.818Z] , [INFO],  [sys-thread-19],  API - File doc_18.pdf uploaded successfully
+[2026-03-12T13:01:12.818Z] , [INFO],  [sys-thread-8],  Storage - Timeout while calling external API Stripe
+[2026-03-12T13:02:12.818Z] , [INFO],  [sys-thread-15],  Storage - Database connection established after 226ms
+[2026-03-12T13:03:12.818Z] , [INFO],  [sys-thread-12],  DB - Database connection lost after 126ms
+[2026-03-12T13:04:12.818Z] , [INFO],  [sys-thread-6],  Storage - Database connection retry after 252ms
+[2026-03-12T13:05:12.818Z] , [INFO],  [sys-thread-13],  AuthService - Processing payment TXN-3905 for amount $2206
+[2026-03-12T13:06:12.818Z] , [INFO],  [sys-thread-19],  DB - Database connection established after 95ms
+[2026-03-12T13:07:12.818Z] , [INFO],  [sys-thread-15],  API - User system logged in from 8.8.8.8
+[2026-03-12T13:08:12.818Z] , [ERROR],  [sys-thread-2],  AuthService - File doc_84.pdf uploaded successfully
+[2026-03-12T13:09:12.818Z] , [ERROR],  [sys-thread-6],  AuthService - File doc_29.pdf uploaded successfully
+[2026-03-12T13:10:12.818Z] , [INFO],  [sys-thread-4],  DB - Failed login attempt for user alice from 192.168.1.1
+[2026-03-12T13:11:12.818Z] , [ERROR],  [sys-thread-12],  PaymentGateway - Processing payment TXN-8242 for amount $4932
+[2026-03-12T13:12:12.818Z] , [INFO],  [sys-thread-13],  Storage - File doc_98.pdf uploaded successfully
+[2026-03-12T13:13:12.818Z] , [INFO],  [sys-thread-14],  API - Failed login attempt for user unknown from 8.8.8.8
+[2026-03-12T13:14:12.818Z] , [INFO],  [sys-thread-1],  AuthService - Database connection lost after 339ms
+[2026-03-12T13:15:12.818Z] , [ERROR],  [sys-thread-10],  API - File doc_88.pdf uploaded successfully
+[2026-03-12T13:16:12.818Z] , [ERROR],  [sys-thread-4],  DB - File doc_51.pdf uploaded successfully
+[2026-03-12T13:17:12.818Z] , [ERROR],  [sys-thread-15],  Storage - User system logged in from 172.16.0.2
+[2026-03-12T13:18:12.818Z] , [INFO],  [sys-thread-14],  AuthService - Timeout while calling external API SendGrid
+[2026-03-12T13:19:12.818Z] , [INFO],  [sys-thread-15],  AuthService - User bob logged in from 192.168.1.1
+[2026-03-12T13:20:12.818Z] , [INFO],  [sys-thread-2],  Storage - Timeout while calling external API Stripe
+[2026-03-12T13:21:12.818Z] , [INFO],  [sys-thread-15],  PaymentGateway - Processing payment TXN-9850 for amount $4358
+[2026-03-12T13:22:12.818Z] , [ERROR],  [sys-thread-2],  AuthService - File doc_61.pdf uploaded successfully
+[2026-03-12T13:23:12.818Z] , [INFO],  [sys-thread-10],  API - Failed login attempt for user alice from 192.168.1.1
+[2026-03-12T13:24:12.818Z] , [WARN],  [sys-thread-1],  DB - Database connection lost after 147ms
+[2026-03-12T13:25:12.818Z] , [INFO],  [sys-thread-7],  PaymentGateway - Processing payment TXN-3550 for amount $3776
+[2026-03-12T13:26:12.818Z] , [INFO],  [sys-thread-2],  DB - File doc_75.pdf uploaded successfully
+[2026-03-12T13:27:12.818Z] , [INFO],  [sys-thread-17],  Storage - Database connection established after 223ms
+[2026-03-12T13:28:12.818Z] , [ERROR],  [sys-thread-4],  AuthService - File doc_27.pdf uploaded successfully
+[2026-03-12T13:29:12.818Z] , [INFO],  [sys-thread-15],  DB - Timeout while calling external API SendGrid
+[2026-03-12T13:30:12.818Z] , [ERROR],  [sys-thread-14],  PaymentGateway - Processing payment TXN-7539 for amount $63
+[2026-03-12T13:31:12.818Z] , [INFO],  [sys-thread-16],  DB - File doc_97.pdf uploaded successfully
+[2026-03-12T13:32:12.818Z] , [INFO],  [sys-thread-10],  PaymentGateway - Database connection retry after 170ms
+[2026-03-12T13:33:12.818Z] , [INFO],  [sys-thread-17],  Storage - File doc_13.pdf uploaded successfully
+[2026-03-12T13:34:12.818Z] , [WARN],  [sys-thread-13],  AuthService - User system logged in from 192.168.1.1
+[2026-03-12T13:35:12.818Z] , [INFO],  [sys-thread-16],  AuthService - File doc_9.pdf uploaded successfully
+[2026-03-12T13:36:12.818Z] , [WARN],  [sys-thread-8],  Storage - Processing payment TXN-3913 for amount $543
+[2026-03-12T13:37:12.818Z] , [INFO],  [sys-thread-6],  AuthService - Timeout while calling external API SendGrid
+[2026-03-12T13:38:12.818Z] , [INFO],  [sys-thread-4],  PaymentGateway - File doc_24.pdf uploaded successfully
+[2026-03-12T13:39:12.818Z] , [WARN],  [sys-thread-14],  Storage - Failed login attempt for user system from 192.168.1.1
+[2026-03-12T13:40:12.818Z] , [INFO],  [sys-thread-8],  AuthService - File doc_100.pdf uploaded successfully
+[2026-03-12T13:41:12.818Z] , [WARN],  [sys-thread-10],  PaymentGateway - Processing payment TXN-3981 for amount $2887
+[2026-03-12T13:42:12.818Z] , [WARN],  [sys-thread-2],  Storage - Timeout while calling external API Twilio
+[2026-03-12T13:43:12.818Z] , [INFO],  [sys-thread-1],  AuthService - File doc_81.pdf uploaded successfully
+[2026-03-12T13:44:12.818Z] , [ERROR],  [sys-thread-15],  DB - User system logged in from 10.0.0.5
+[2026-03-12T13:45:12.818Z] , [ERROR],  [sys-thread-2],  API - File doc_70.pdf uploaded successfully
+[2026-03-12T13:46:12.818Z] , [INFO],  [sys-thread-9],  DB - Processing payment TXN-3317 for amount $630
+[2026-03-12T13:47:12.818Z] , [INFO],  [sys-thread-7],  PaymentGateway - Database connection established after 14ms
+[2026-03-12T13:48:12.818Z] , [INFO],  [sys-thread-14],  AuthService - File doc_23.pdf uploaded successfully
+[2026-03-12T13:49:12.818Z] , [WARN],  [sys-thread-8],  API - File doc_76.pdf uploaded successfully
+[2026-03-12T13:50:12.818Z] , [WARN],  [sys-thread-12],  AuthService - Processing payment TXN-4274 for amount $3284
+[2026-03-12T13:51:12.818Z] , [WARN],  [sys-thread-11],  PaymentGateway - Failed login attempt for user bob from 192.168.1.1
+[2026-03-12T13:52:12.818Z] , [ERROR],  [sys-thread-4],  AuthService - Database connection retry after 361ms
+[2026-03-12T13:53:12.818Z] , [INFO],  [sys-thread-7],  PaymentGateway - Database connection retry after 201ms
+[2026-03-12T13:54:12.818Z] , [INFO],  [sys-thread-5],  AuthService - File doc_26.pdf uploaded successfully
+[2026-03-12T13:55:12.818Z] , [INFO],  [sys-thread-14],  Storage - File doc_11.pdf uploaded successfully
+[2026-03-12T13:56:12.818Z] , [ERROR],  [sys-thread-5],  API - User system logged in from 8.8.8.8
+[2026-03-12T13:57:12.818Z] , [INFO],  [sys-thread-14],  API - Timeout while calling external API SendGrid
+[2026-03-12T13:58:12.818Z] , [INFO],  [sys-thread-13],  DB - User alice logged in from 192.168.1.1
+[2026-03-12T13:59:12.818Z] , [INFO],  [sys-thread-6],  API - File doc_80.pdf uploaded successfully
+[2026-03-12T14:00:12.818Z] , [INFO],  [sys-thread-17],  API - Timeout while calling external API SendGrid
+[2026-03-12T14:01:12.818Z] , [WARN],  [sys-thread-19],  API - Processing payment TXN-4253 for amount $4095
+[2026-03-12T14:02:12.818Z] , [INFO],  [sys-thread-19],  API - User system logged in from 8.8.8.8
+[2026-03-12T14:03:12.818Z] , [INFO],  [sys-thread-3],  DB - Timeout while calling external API AWS
+[2026-03-12T14:04:12.818Z] , [INFO],  [sys-thread-17],  Storage - Processing payment TXN-7716 for amount $3470
+[2026-03-12T14:05:12.818Z] , [INFO],  [sys-thread-12],  API - User bob logged in from 8.8.8.8
+[2026-03-12T14:06:12.818Z] , [ERROR],  [sys-thread-18],  Storage - Processing payment TXN-2579 for amount $4719
+[2026-03-12T14:07:12.818Z] , [INFO],  [sys-thread-4],  API - Processing payment TXN-7144 for amount $850
+[2026-03-12T14:08:12.818Z] , [INFO],  [sys-thread-19],  Storage - Processing payment TXN-5161 for amount $348
+[2026-03-12T14:09:12.818Z] , [WARN],  [sys-thread-16],  DB - Timeout while calling external API Stripe
+[2026-03-12T14:10:12.818Z] , [INFO],  [sys-thread-9],  API - User system logged in from 172.16.0.2
+[2026-03-12T14:11:12.818Z] , [INFO],  [sys-thread-18],  DB - Database connection established after 95ms
+[2026-03-12T14:12:12.818Z] , [INFO],  [sys-thread-19],  Storage - Failed login attempt for user alice from 10.0.0.5
+[2026-03-12T14:13:12.818Z] , [INFO],  [sys-thread-15],  API - User unknown logged in from 172.16.0.2
+[2026-03-12T14:14:12.818Z] , [INFO],  [sys-thread-20],  PaymentGateway - File doc_29.pdf uploaded successfully
+[2026-03-12T14:15:12.818Z] , [INFO],  [sys-thread-19],  PaymentGateway - Processing payment TXN-2141 for amount $2929
+[2026-03-12T14:16:12.818Z] , [WARN],  [sys-thread-19],  Storage - File doc_28.pdf uploaded successfully
+[2026-03-12T14:17:12.818Z] , [INFO],  [sys-thread-4],  AuthService - Processing payment TXN-2901 for amount $3467
+[2026-03-12T14:18:12.818Z] , [WARN],  [sys-thread-20],  AuthService - User alice logged in from 192.168.1.1
+[2026-03-12T14:19:12.818Z] , [INFO],  [sys-thread-14],  AuthService - Timeout while calling external API SendGrid
+[2026-03-12T14:20:12.818Z] , [ERROR],  [sys-thread-2],  Storage - Timeout while calling external API SendGrid
+[2026-03-12T14:21:12.818Z] , [WARN],  [sys-thread-3],  AuthService - File doc_18.pdf uploaded successfully
+[2026-03-12T14:22:12.818Z] , [INFO],  [sys-thread-11],  API - Failed login attempt for user unknown from 172.16.0.2
+[2026-03-12T14:23:12.818Z] , [WARN],  [sys-thread-5],  PaymentGateway - File doc_73.pdf uploaded successfully
+[2026-03-12T14:24:12.818Z] , [INFO],  [sys-thread-8],  Storage - Database connection lost after 192ms
+[2026-03-12T14:25:12.818Z] , [INFO],  [sys-thread-9],  AuthService - Processing payment TXN-5049 for amount $428
+[2026-03-12T14:26:12.818Z] , [WARN],  [sys-thread-8],  PaymentGateway - Database connection retry after 241ms
+[2026-03-12T14:27:12.818Z] , [WARN],  [sys-thread-14],  AuthService - Database connection retry after 70ms
+[2026-03-12T14:28:12.818Z] , [ERROR],  [sys-thread-4],  PaymentGateway - User bob logged in from 8.8.8.8
+[2026-03-12T14:29:12.818Z] , [ERROR],  [sys-thread-10],  PaymentGateway - File doc_92.pdf uploaded successfully
+[2026-03-12T14:30:12.818Z] , [INFO],  [sys-thread-11],  DB - Timeout while calling external API AWS
+[2026-03-12T14:31:12.818Z] , [INFO],  [sys-thread-3],  PaymentGateway - Failed login attempt for user system from 172.16.0.2
+[2026-03-12T14:32:12.818Z] , [INFO],  [sys-thread-7],  DB - Timeout while calling external API Twilio
+[2026-03-12T14:33:12.818Z] , [INFO],  [sys-thread-4],  DB - Failed login attempt for user system from 172.16.0.2
+[2026-03-12T14:34:12.818Z] , [INFO],  [sys-thread-18],  API - File doc_14.pdf uploaded successfully
+[2026-03-12T14:35:12.818Z] , [INFO],  [sys-thread-13],  DB - Processing payment TXN-6005 for amount $2130
+[2026-03-12T14:36:12.818Z] , [ERROR],  [sys-thread-14],  DB - Timeout while calling external API Twilio
+[2026-03-12T14:37:12.818Z] , [INFO],  [sys-thread-11],  AuthService - User alice logged in from 172.16.0.2
+[2026-03-12T14:38:12.818Z] , [INFO],  [sys-thread-15],  API - Database connection established after 70ms
+[2026-03-12T14:39:12.818Z] , [ERROR],  [sys-thread-5],  AuthService - Processing payment TXN-2155 for amount $1006
+[2026-03-12T14:40:12.818Z] , [WARN],  [sys-thread-15],  Storage - Database connection lost after 139ms
+[2026-03-12T14:41:12.818Z] , [WARN],  [sys-thread-12],  Storage - Processing payment TXN-4510 for amount $1374
+[2026-03-12T14:42:12.818Z] , [ERROR],  [sys-thread-19],  PaymentGateway - File doc_92.pdf uploaded successfully
+[2026-03-12T14:43:12.818Z] , [INFO],  [sys-thread-4],  PaymentGateway - Database connection established after 64ms
+[2026-03-12T14:44:12.818Z] , [INFO],  [sys-thread-9],  PaymentGateway - Failed login attempt for user alice from 172.16.0.2
+[2026-03-12T14:45:12.818Z] , [WARN],  [sys-thread-15],  API - File doc_57.pdf uploaded successfully
+[2026-03-12T14:46:12.818Z] , [WARN],  [sys-thread-13],  DB - Database connection established after 436ms
+[2026-03-12T14:47:12.818Z] , [WARN],  [sys-thread-7],  DB - File doc_36.pdf uploaded successfully
+[2026-03-12T14:48:12.818Z] , [ERROR],  [sys-thread-3],  Storage - Timeout while calling external API SendGrid
+[2026-03-12T14:49:12.818Z] , [INFO],  [sys-thread-10],  API - Failed login attempt for user system from 192.168.1.1
+[2026-03-12T14:50:12.818Z] , [WARN],  [sys-thread-6],  PaymentGateway - Failed login attempt for user bob from 192.168.1.1
+[2026-03-12T14:51:12.818Z] , [INFO],  [sys-thread-16],  DB - User admin logged in from 192.168.1.1
+[2026-03-12T14:52:12.818Z] , [INFO],  [sys-thread-13],  PaymentGateway - Database connection retry after 346ms
+[2026-03-12T14:53:12.818Z] , [INFO],  [sys-thread-14],  API - Database connection lost after 344ms
+[2026-03-12T14:54:12.818Z] , [INFO],  [sys-thread-20],  AuthService - Failed login attempt for user alice from 192.168.1.1
+[2026-03-12T14:55:12.818Z] , [INFO],  [sys-thread-15],  Storage - Timeout while calling external API Twilio
+[2026-03-12T14:56:12.818Z] , [INFO],  [sys-thread-17],  DB - Processing payment TXN-8320 for amount $1562
+[2026-03-12T14:57:12.818Z] , [INFO],  [sys-thread-7],  Storage - Timeout while calling external API AWS
+[2026-03-12T14:58:12.818Z] , [INFO],  [sys-thread-6],  DB - Database connection lost after 107ms
+[2026-03-12T14:59:12.818Z] , [ERROR],  [sys-thread-3],  PaymentGateway - Database connection retry after 242ms
+[2026-03-12T15:00:12.818Z] , [INFO],  [sys-thread-14],  AuthService - Timeout while calling external API Stripe
+[2026-03-12T15:01:12.818Z] , [ERROR],  [sys-thread-12],  PaymentGateway - Database connection retry after 110ms
+[2026-03-12T15:02:12.818Z] , [ERROR],  [sys-thread-11],  Storage - Processing payment TXN-1354 for amount $3942
+[2026-03-12T15:03:12.818Z] , [INFO],  [sys-thread-16],  Storage - Failed login attempt for user bob from 10.0.0.5
+[2026-03-12T15:04:12.818Z] , [INFO],  [sys-thread-17],  PaymentGateway - File doc_63.pdf uploaded successfully
+[2026-03-12T15:05:12.818Z] , [WARN],  [sys-thread-10],  DB - Database connection lost after 407ms
+[2026-03-12T15:06:12.818Z] , [WARN],  [sys-thread-5],  DB - File doc_5.pdf uploaded successfully
+[2026-03-12T15:07:12.818Z] , [INFO],  [sys-thread-12],  AuthService - Timeout while calling external API Stripe
+[2026-03-12T15:08:12.818Z] , [INFO],  [sys-thread-2],  Storage - Failed login attempt for user bob from 8.8.8.8
+[2026-03-12T15:09:12.818Z] , [INFO],  [sys-thread-18],  PaymentGateway - Timeout while calling external API Twilio
+[2026-03-12T15:10:12.818Z] , [INFO],  [sys-thread-3],  AuthService - User unknown logged in from 10.0.0.5
+[2026-03-12T15:11:12.818Z] , [INFO],  [sys-thread-17],  DB - User unknown logged in from 192.168.1.1
+[2026-03-12T15:12:12.818Z] , [ERROR],  [sys-thread-17],  DB - User alice logged in from 172.16.0.2
+[2026-03-12T15:13:12.818Z] , [INFO],  [sys-thread-17],  Storage - Database connection lost after 52ms
+[2026-03-12T15:14:12.818Z] , [INFO],  [sys-thread-5],  PaymentGateway - Database connection lost after 263ms
+[2026-03-12T15:15:12.818Z] , [WARN],  [sys-thread-12],  AuthService - Processing payment TXN-5722 for amount $4858
+[2026-03-12T15:16:12.818Z] , [INFO],  [sys-thread-13],  DB - File doc_79.pdf uploaded successfully
+[2026-03-12T15:17:12.818Z] , [WARN],  [sys-thread-17],  DB - Database connection lost after 216ms
+[2026-03-12T15:18:12.818Z] , [ERROR],  [sys-thread-20],  PaymentGateway - Database connection lost after 10ms
+[2026-03-12T15:19:12.818Z] , [INFO],  [sys-thread-13],  PaymentGateway - Failed login attempt for user bob from 10.0.0.5
+[2026-03-12T15:20:12.818Z] , [INFO],  [sys-thread-10],  API - Timeout while calling external API Twilio
+[2026-03-12T15:21:12.818Z] , [INFO],  [sys-thread-9],  PaymentGateway - File doc_69.pdf uploaded successfully
+[2026-03-12T15:22:12.818Z] , [INFO],  [sys-thread-5],  Storage - Timeout while calling external API Stripe
+[2026-03-12T15:23:12.818Z] , [WARN],  [sys-thread-10],  Storage - Timeout while calling external API Twilio
+[2026-03-12T15:24:12.818Z] , [ERROR],  [sys-thread-4],  DB - Database connection established after 477ms
+[2026-03-12T15:25:12.818Z] , [INFO],  [sys-thread-3],  PaymentGateway - File doc_89.pdf uploaded successfully
+[2026-03-12T15:26:12.818Z] , [WARN],  [sys-thread-15],  AuthService - User bob logged in from 192.168.1.1
+[2026-03-12T15:27:12.818Z] , [ERROR],  [sys-thread-5],  PaymentGateway - Database connection retry after 118ms
+[2026-03-12T15:28:12.818Z] , [INFO],  [sys-thread-4],  DB - Failed login attempt for user unknown from 192.168.1.1
+[2026-03-12T15:29:12.818Z] , [INFO],  [sys-thread-19],  API - Timeout while calling external API AWS
+[2026-03-12T15:30:12.818Z] , [ERROR],  [sys-thread-9],  AuthService - Processing payment TXN-8478 for amount $3680
+[2026-03-12T15:31:12.818Z] , [ERROR],  [sys-thread-17],  AuthService - Processing payment TXN-9761 for amount $2279
+[2026-03-12T15:32:12.818Z] , [ERROR],  [sys-thread-19],  DB - User unknown logged in from 192.168.1.1
+[2026-03-12T15:33:12.818Z] , [ERROR],  [sys-thread-7],  PaymentGateway - User alice logged in from 192.168.1.1
+[2026-03-12T15:34:12.818Z] , [ERROR],  [sys-thread-7],  PaymentGateway - User admin logged in from 10.0.0.5
+[2026-03-12T15:35:12.818Z] , [ERROR],  [sys-thread-14],  API - Processing payment TXN-8656 for amount $1047
+[2026-03-12T15:36:12.818Z] , [INFO],  [sys-thread-20],  DB - User admin logged in from 8.8.8.8
+[2026-03-12T15:37:12.818Z] , [INFO],  [sys-thread-6],  DB - User unknown logged in from 8.8.8.8
+[2026-03-12T15:38:12.818Z] , [INFO],  [sys-thread-9],  AuthService - Processing payment TXN-7780 for amount $3580
+[2026-03-12T15:39:12.818Z] , [INFO],  [sys-thread-3],  Storage - Processing payment TXN-9119 for amount $2960
+[2026-03-12T15:40:12.818Z] , [INFO],  [sys-thread-16],  PaymentGateway - File doc_63.pdf uploaded successfully
+[2026-03-12T15:41:12.818Z] , [INFO],  [sys-thread-17],  AuthService - Timeout while calling external API AWS
+[2026-03-12T15:42:12.818Z] , [WARN],  [sys-thread-18],  API - Processing payment TXN-6323 for amount $2358
+[2026-03-12T15:43:12.818Z] , [ERROR],  [sys-thread-10],  API - File doc_53.pdf uploaded successfully
+[2026-03-12T15:44:12.818Z] , [INFO],  [sys-thread-8],  API - Processing payment TXN-7322 for amount $1815
+[2026-03-12T15:45:12.818Z] , [INFO],  [sys-thread-1],  AuthService - File doc_98.pdf uploaded successfully
+[2026-03-12T15:46:12.818Z] , [ERROR],  [sys-thread-8],  DB - User admin logged in from 8.8.8.8
+[2026-03-12T15:47:12.818Z] , [INFO],  [sys-thread-15],  DB - Timeout while calling external API SendGrid
+[2026-03-12T15:48:12.818Z] , [INFO],  [sys-thread-15],  API - Database connection established after 110ms
+[2026-03-12T15:49:12.818Z] , [INFO],  [sys-thread-10],  API - Timeout while calling external API Twilio
+[2026-03-12T15:50:12.818Z] , [INFO],  [sys-thread-3],  PaymentGateway - Database connection established after 6ms
+[2026-03-12T15:51:12.818Z] , [INFO],  [sys-thread-7],  Storage - Failed login attempt for user admin from 172.16.0.2
+[2026-03-12T15:52:12.818Z] , [INFO],  [sys-thread-3],  API - Failed login attempt for user admin from 8.8.8.8
+[2026-03-12T15:53:12.818Z] , [INFO],  [sys-thread-13],  API - User alice logged in from 8.8.8.8
+[2026-03-12T15:54:12.818Z] , [WARN],  [sys-thread-9],  API - Failed login attempt for user unknown from 172.16.0.2
+[2026-03-12T15:55:12.818Z] , [INFO],  [sys-thread-10],  Storage - Timeout while calling external API Twilio
+[2026-03-12T15:56:12.818Z] , [INFO],  [sys-thread-10],  PaymentGateway - Processing payment TXN-1304 for amount $2552
+[2026-03-12T15:57:12.818Z] , [WARN],  [sys-thread-2],  Storage - Failed login attempt for user alice from 10.0.0.5
+[2026-03-12T15:58:12.818Z] , [INFO],  [sys-thread-9],  AuthService - Timeout while calling external API Twilio
+[2026-03-12T15:59:12.818Z] , [INFO],  [sys-thread-11],  DB - Failed login attempt for user alice from 192.168.1.1
+[2026-03-12T16:00:12.818Z] , [INFO],  [sys-thread-13],  API - User unknown logged in from 192.168.1.1
+[2026-03-12T16:01:12.818Z] , [INFO],  [sys-thread-2],  PaymentGateway - Failed login attempt for user alice from 8.8.8.8
+[2026-03-12T16:02:12.818Z] , [WARN],  [sys-thread-7],  Storage - File doc_16.pdf uploaded successfully
+[2026-03-12T16:03:12.818Z] , [INFO],  [sys-thread-5],  DB - Database connection retry after 350ms
+[2026-03-12T16:04:12.818Z] , [INFO],  [sys-thread-4],  DB - Timeout while calling external API SendGrid
+[2026-03-12T16:05:12.818Z] , [ERROR],  [sys-thread-20],  AuthService - Timeout while calling external API Stripe
+[2026-03-12T16:06:12.818Z] , [WARN],  [sys-thread-13],  AuthService - Database connection retry after 167ms
+[2026-03-12T16:07:12.818Z] , [ERROR],  [sys-thread-16],  Storage - Timeout while calling external API Twilio
+[2026-03-12T16:08:12.818Z] , [WARN],  [sys-thread-1],  PaymentGateway - Timeout while calling external API Twilio
+[2026-03-12T16:09:12.818Z] , [INFO],  [sys-thread-6],  DB - Failed login attempt for user unknown from 172.16.0.2
+[2026-03-12T16:10:12.818Z] , [INFO],  [sys-thread-18],  Storage - User admin logged in from 192.168.1.1
+[2026-03-12T16:11:12.818Z] , [INFO],  [sys-thread-2],  Storage - User bob logged in from 8.8.8.8
+[2026-03-12T16:12:12.818Z] , [WARN],  [sys-thread-7],  Storage - Processing payment TXN-6018 for amount $1267
+[2026-03-12T16:13:12.818Z] , [INFO],  [sys-thread-3],  PaymentGateway - Database connection retry after 125ms
+[2026-03-12T16:14:12.818Z] , [WARN],  [sys-thread-10],  AuthService - User alice logged in from 8.8.8.8
+[2026-03-12T16:15:12.818Z] , [INFO],  [sys-thread-13],  AuthService - Database connection retry after 90ms
+[2026-03-12T16:16:12.818Z] , [WARN],  [sys-thread-12],  Storage - Processing payment TXN-4593 for amount $2854
+[2026-03-12T16:17:12.818Z] , [INFO],  [sys-thread-19],  AuthService - User bob logged in from 8.8.8.8
+[2026-03-12T16:18:12.818Z] , [INFO],  [sys-thread-5],  PaymentGateway - Failed login attempt for user unknown from 8.8.8.8
+[2026-03-12T16:19:12.818Z] , [INFO],  [sys-thread-11],  API - Processing payment TXN-8009 for amount $1960
+[2026-03-12T16:20:12.818Z] , [ERROR],  [sys-thread-8],  PaymentGateway - User system logged in from 172.16.0.2
+[2026-03-12T16:21:12.818Z] , [WARN],  [sys-thread-13],  API - Timeout while calling external API Twilio
+[2026-03-12T16:22:12.818Z] , [ERROR],  [sys-thread-9],  Storage - Failed login attempt for user system from 172.16.0.2
+[2026-03-12T16:23:12.818Z] , [ERROR],  [sys-thread-3],  Storage - User alice logged in from 192.168.1.1
+[2026-03-12T16:24:12.818Z] , [INFO],  [sys-thread-9],  DB - File doc_65.pdf uploaded successfully
+[2026-03-12T16:25:12.818Z] , [INFO],  [sys-thread-15],  API - File doc_37.pdf uploaded successfully
+[2026-03-12T16:26:12.818Z] , [ERROR],  [sys-thread-5],  AuthService - Timeout while calling external API AWS
+[2026-03-12T16:27:12.818Z] , [INFO],  [sys-thread-20],  AuthService - Timeout while calling external API Stripe
+[2026-03-12T16:28:12.818Z] , [ERROR],  [sys-thread-13],  PaymentGateway - Failed login attempt for user alice from 192.168.1.1
+[2026-03-12T16:29:12.818Z] , [INFO],  [sys-thread-8],  DB - File doc_33.pdf uploaded successfully
+[2026-03-12T16:30:12.818Z] , [INFO],  [sys-thread-17],  AuthService - Database connection retry after 113ms
+[2026-03-12T16:31:12.818Z] , [ERROR],  [sys-thread-19],  PaymentGateway - Failed login attempt for user unknown from 10.0.0.5
+[2026-03-12T16:32:12.818Z] , [INFO],  [sys-thread-6],  PaymentGateway - File doc_100.pdf uploaded successfully
+[2026-03-12T16:33:12.818Z] , [ERROR],  [sys-thread-11],  API - Processing payment TXN-9721 for amount $3252
+[2026-03-12T16:34:12.818Z] , [ERROR],  [sys-thread-14],  AuthService - Database connection retry after 370ms
+[2026-03-12T16:35:12.818Z] , [WARN],  [sys-thread-19],  DB - User bob logged in from 8.8.8.8
+[2026-03-12T16:36:12.818Z] , [ERROR],  [sys-thread-7],  PaymentGateway - Failed login attempt for user bob from 8.8.8.8
+[2026-03-12T16:37:12.818Z] , [INFO],  [sys-thread-3],  PaymentGateway - User bob logged in from 10.0.0.5
+[2026-03-12T16:38:12.818Z] , [INFO],  [sys-thread-14],  AuthService - File doc_27.pdf uploaded successfully
+[2026-03-12T16:39:12.818Z] , [INFO],  [sys-thread-9],  Storage - Database connection lost after 27ms
+[2026-03-12T16:40:12.818Z] , [INFO],  [sys-thread-2],  Storage - Processing payment TXN-2200 for amount $3065
+[2026-03-12T16:41:12.818Z] , [INFO],  [sys-thread-2],  API - Processing payment TXN-7205 for amount $1191
+[2026-03-12T16:42:12.818Z] , [INFO],  [sys-thread-15],  DB - Processing payment TXN-6761 for amount $4077
+[2026-03-12T16:43:12.818Z] , [WARN],  [sys-thread-9],  PaymentGateway - Database connection lost after 486ms
+[2026-03-12T16:44:12.818Z] , [WARN],  [sys-thread-1],  API - File doc_29.pdf uploaded successfully
+[2026-03-12T16:45:12.818Z] , [INFO],  [sys-thread-7],  Storage - Failed login attempt for user alice from 10.0.0.5
+[2026-03-12T16:46:12.818Z] , [INFO],  [sys-thread-16],  DB - Timeout while calling external API Stripe
+[2026-03-12T16:47:12.818Z] , [WARN],  [sys-thread-18],  API - Timeout while calling external API SendGrid
+[2026-03-12T16:48:12.818Z] , [INFO],  [sys-thread-8],  PaymentGateway - Database connection established after 58ms
+[2026-03-12T16:49:12.818Z] , [WARN],  [sys-thread-6],  PaymentGateway - Failed login attempt for user unknown from 10.0.0.5
+[2026-03-12T16:50:12.818Z] , [INFO],  [sys-thread-8],  Storage - Processing payment TXN-4265 for amount $1556
+[2026-03-12T16:51:12.818Z] , [ERROR],  [sys-thread-19],  PaymentGateway - User bob logged in from 8.8.8.8
+[2026-03-12T16:52:12.818Z] , [INFO],  [sys-thread-20],  DB - Processing payment TXN-8813 for amount $1034
+[2026-03-12T16:53:12.818Z] , [INFO],  [sys-thread-4],  Storage - File doc_42.pdf uploaded successfully
+[2026-03-12T16:54:12.818Z] , [ERROR],  [sys-thread-15],  DB - Processing payment TXN-8923 for amount $80
+[2026-03-12T16:55:12.818Z] , [INFO],  [sys-thread-14],  AuthService - Timeout while calling external API Twilio
+[2026-03-12T16:56:12.818Z] , [INFO],  [sys-thread-9],  DB - File doc_27.pdf uploaded successfully
+[2026-03-12T16:57:12.818Z] , [ERROR],  [sys-thread-10],  DB - Timeout while calling external API Twilio
+[2026-03-12T16:58:12.818Z] , [INFO],  [sys-thread-9],  PaymentGateway - Failed login attempt for user unknown from 10.0.0.5
+[2026-03-12T16:59:12.818Z] , [ERROR],  [sys-thread-11],  DB - User system logged in from 8.8.8.8
+[2026-03-12T17:00:12.818Z] , [INFO],  [sys-thread-15],  DB - Timeout while calling external API AWS
+[2026-03-12T17:01:12.818Z] , [INFO],  [sys-thread-8],  PaymentGateway - User alice logged in from 172.16.0.2
+[2026-03-12T17:02:12.818Z] , [INFO],  [sys-thread-16],  AuthService - User admin logged in from 192.168.1.1
+[2026-03-12T17:03:12.818Z] , [INFO],  [sys-thread-12],  PaymentGateway - Processing payment TXN-5598 for amount $540
+[2026-03-12T17:04:12.818Z] , [INFO],  [sys-thread-7],  AuthService - Failed login attempt for user alice from 192.168.1.1
+[2026-03-12T17:05:12.818Z] , [INFO],  [sys-thread-5],  AuthService - File doc_18.pdf uploaded successfully
+[2026-03-12T17:06:12.818Z] , [ERROR],  [sys-thread-18],  AuthService - Timeout while calling external API SendGrid
+[2026-03-12T17:07:12.818Z] , [INFO],  [sys-thread-13],  DB - File doc_58.pdf uploaded successfully
+[2026-03-12T17:08:12.818Z] , [INFO],  [sys-thread-6],  API - Failed login attempt for user bob from 10.0.0.5
+[2026-03-12T17:09:12.818Z] , [INFO],  [sys-thread-6],  PaymentGateway - Timeout while calling external API Stripe
+[2026-03-12T17:10:12.818Z] , [INFO],  [sys-thread-4],  API - Database connection established after 465ms
+[2026-03-12T17:11:12.818Z] , [INFO],  [sys-thread-5],  Storage - File doc_41.pdf uploaded successfully
+[2026-03-12T17:12:12.818Z] , [WARN],  [sys-thread-14],  PaymentGateway - Database connection established after 200ms
+[2026-03-12T17:13:12.818Z] , [INFO],  [sys-thread-9],  AuthService - File doc_56.pdf uploaded successfully
+[2026-03-12T17:14:12.818Z] , [INFO],  [sys-thread-3],  PaymentGateway - Database connection established after 230ms
+[2026-03-12T17:15:12.818Z] , [INFO],  [sys-thread-17],  Storage - Timeout while calling external API Twilio
+[2026-03-12T17:16:12.818Z] , [INFO],  [sys-thread-12],  API - User unknown logged in from 8.8.8.8
+[2026-03-12T17:17:12.818Z] , [WARN],  [sys-thread-7],  PaymentGateway - Timeout while calling external API SendGrid
+[2026-03-12T17:18:12.818Z] , [INFO],  [sys-thread-14],  API - Database connection lost after 434ms
+[2026-03-12T17:19:12.818Z] , [INFO],  [sys-thread-12],  DB - File doc_26.pdf uploaded successfully
+[2026-03-12T17:20:12.818Z] , [WARN],  [sys-thread-5],  Storage - User bob logged in from 10.0.0.5
+[2026-03-12T17:21:12.818Z] , [INFO],  [sys-thread-12],  Storage - File doc_36.pdf uploaded successfully
+[2026-03-12T17:22:12.818Z] , [ERROR],  [sys-thread-16],  Storage - User system logged in from 10.0.0.5
+[2026-03-12T17:23:12.818Z] , [WARN],  [sys-thread-11],  API - File doc_74.pdf uploaded successfully
+[2026-03-12T17:24:12.818Z] , [ERROR],  [sys-thread-3],  PaymentGateway - User admin logged in from 8.8.8.8
+[2026-03-12T17:25:12.818Z] , [WARN],  [sys-thread-15],  Storage - User unknown logged in from 192.168.1.1
+[2026-03-12T17:26:12.818Z] , [INFO],  [sys-thread-11],  API - Failed login attempt for user admin from 8.8.8.8
+[2026-03-12T17:27:12.818Z] , [INFO],  [sys-thread-11],  Storage - User unknown logged in from 172.16.0.2
+[2026-03-12T17:28:12.818Z] , [INFO],  [sys-thread-7],  Storage - Failed login attempt for user alice from 8.8.8.8
+[2026-03-12T17:29:12.818Z] , [INFO],  [sys-thread-13],  API - User admin logged in from 10.0.0.5
+[2026-03-12T17:30:12.818Z] , [ERROR],  [sys-thread-13],  Storage - File doc_23.pdf uploaded successfully
+[2026-03-12T17:31:12.818Z] , [INFO],  [sys-thread-16],  Storage - User bob logged in from 192.168.1.1
+[2026-03-12T17:32:12.818Z] , [INFO],  [sys-thread-12],  AuthService - Timeout while calling external API AWS
+[2026-03-12T17:33:12.818Z] , [WARN],  [sys-thread-20],  PaymentGateway - Failed login attempt for user bob from 192.168.1.1
+[2026-03-12T17:34:12.818Z] , [WARN],  [sys-thread-5],  DB - Failed login attempt for user alice from 192.168.1.1
+[2026-03-12T17:35:12.818Z] , [INFO],  [sys-thread-13],  API - Database connection established after 56ms
+[2026-03-12T17:36:12.818Z] , [INFO],  [sys-thread-7],  AuthService - Database connection retry after 50ms
+[2026-03-12T17:37:12.818Z] , [INFO],  [sys-thread-18],  API - User admin logged in from 192.168.1.1
+[2026-03-12T17:38:12.818Z] , [ERROR],  [sys-thread-10],  DB - Processing payment TXN-5367 for amount $397
+[2026-03-12T17:39:12.818Z] , [INFO],  [sys-thread-20],  API - Processing payment TXN-2574 for amount $1370
+[2026-03-12T17:40:12.818Z] , [INFO],  [sys-thread-12],  AuthService - User alice logged in from 192.168.1.1
+[2026-03-12T17:41:12.818Z] , [INFO],  [sys-thread-20],  DB - Failed login attempt for user unknown from 172.16.0.2
+[2026-03-12T17:42:12.818Z] , [ERROR],  [sys-thread-8],  DB - Failed login attempt for user alice from 172.16.0.2
+[2026-03-12T17:43:12.818Z] , [WARN],  [sys-thread-10],  API - Processing payment TXN-9469 for amount $1285
+[2026-03-12T17:44:12.818Z] , [INFO],  [sys-thread-4],  PaymentGateway - File doc_72.pdf uploaded successfully
+[2026-03-12T17:45:12.818Z] , [INFO],  [sys-thread-15],  Storage - Failed login attempt for user alice from 192.168.1.1
+[2026-03-12T17:46:12.818Z] , [INFO],  [sys-thread-12],  Storage - User system logged in from 8.8.8.8
+[2026-03-12T17:47:12.818Z] , [INFO],  [sys-thread-10],  DB - User system logged in from 172.16.0.2
+[2026-03-12T17:48:12.818Z] , [ERROR],  [sys-thread-10],  Storage - File doc_12.pdf uploaded successfully
+[2026-03-12T17:49:12.818Z] , [ERROR],  [sys-thread-17],  AuthService - Timeout while calling external API Stripe
+[2026-03-12T17:50:12.818Z] , [ERROR],  [sys-thread-3],  Storage - Database connection established after 39ms
+[2026-03-12T17:51:12.818Z] , [WARN],  [sys-thread-15],  PaymentGateway - User system logged in from 172.16.0.2
+[2026-03-12T17:52:12.818Z] , [INFO],  [sys-thread-8],  AuthService - Database connection retry after 148ms
+[2026-03-12T17:53:12.818Z] , [INFO],  [sys-thread-1],  PaymentGateway - Failed login attempt for user alice from 172.16.0.2
+[2026-03-12T17:54:12.818Z] , [INFO],  [sys-thread-15],  PaymentGateway - User alice logged in from 192.168.1.1
+[2026-03-12T17:55:12.818Z] , [INFO],  [sys-thread-14],  Storage - Database connection retry after 260ms
+[2026-03-12T17:56:12.818Z] , [INFO],  [sys-thread-5],  PaymentGateway - User bob logged in from 8.8.8.8
+[2026-03-12T17:57:12.818Z] , [INFO],  [sys-thread-19],  API - Database connection established after 309ms
+[2026-03-12T17:58:12.818Z] , [WARN],  [sys-thread-19],  Storage - Timeout while calling external API Twilio
+[2026-03-12T17:59:12.818Z] , [ERROR],  [sys-thread-17],  DB - File doc_75.pdf uploaded successfully
+[2026-03-12T18:00:12.818Z] , [INFO],  [sys-thread-6],  AuthService - Timeout while calling external API SendGrid
+[2026-03-12T18:01:12.818Z] , [ERROR],  [sys-thread-13],  API - Failed login attempt for user admin from 172.16.0.2
+[2026-03-12T18:02:12.818Z] , [WARN],  [sys-thread-2],  DB - Failed login attempt for user system from 172.16.0.2
+[2026-03-12T18:03:12.818Z] , [ERROR],  [sys-thread-11],  Storage - Processing payment TXN-1758 for amount $593
+[2026-03-12T18:04:12.818Z] , [INFO],  [sys-thread-16],  API - User bob logged in from 192.168.1.1
+[2026-03-12T18:05:12.818Z] , [WARN],  [sys-thread-17],  AuthService - File doc_93.pdf uploaded successfully
+[2026-03-12T18:06:12.818Z] , [INFO],  [sys-thread-20],  Storage - User system logged in from 8.8.8.8
+[2026-03-12T18:07:12.818Z] , [INFO],  [sys-thread-11],  AuthService - Database connection established after 365ms
+[2026-03-12T18:08:12.818Z] , [INFO],  [sys-thread-15],  AuthService - User alice logged in from 8.8.8.8
+[2026-03-12T18:09:12.818Z] , [ERROR],  [sys-thread-8],  DB - File doc_65.pdf uploaded successfully
+[2026-03-12T18:10:12.818Z] , [INFO],  [sys-thread-20],  Storage - File doc_60.pdf uploaded successfully
+[2026-03-12T18:11:12.818Z] , [ERROR],  [sys-thread-10],  AuthService - Timeout while calling external API Stripe
+[2026-03-12T18:12:12.818Z] , [INFO],  [sys-thread-14],  Storage - Database connection retry after 79ms
+[2026-03-12T18:13:12.818Z] , [ERROR],  [sys-thread-10],  Storage - User unknown logged in from 192.168.1.1
+[2026-03-12T18:14:12.818Z] , [INFO],  [sys-thread-20],  DB - Failed login attempt for user alice from 10.0.0.5
+[2026-03-12T18:15:12.818Z] , [INFO],  [sys-thread-5],  DB - Database connection lost after 464ms
+[2026-03-12T18:16:12.818Z] , [FATAL],  [sys-thread-2],  DB - CRITICAL MEMORY LEAK IN CoreEngine module
+[2026-03-12T18:17:12.818Z] , [INFO],  [sys-thread-3],  API - Timeout while calling external API AWS
+[2026-03-12T18:18:12.818Z] , [WARN],  [sys-thread-8],  DB - User unknown logged in from 172.16.0.2
+[2026-03-12T18:19:12.818Z] , [ERROR],  [sys-thread-20],  AuthService - Processing payment TXN-4233 for amount $409
+[2026-03-12T18:20:12.818Z] , [INFO],  [sys-thread-18],  PaymentGateway - User bob logged in from 192.168.1.1
+[2026-03-12T18:21:12.818Z] , [ERROR],  [sys-thread-7],  AuthService - Database connection retry after 312ms
+[2026-03-12T18:22:12.818Z] , [ERROR],  [sys-thread-8],  AuthService - Processing payment TXN-5143 for amount $4716
+[2026-03-12T18:23:12.818Z] , [ERROR],  [sys-thread-10],  Storage - User unknown logged in from 10.0.0.5
+[2026-03-12T18:24:12.818Z] , [ERROR],  [sys-thread-18],  Storage - Failed login attempt for user unknown from 8.8.8.8
+[2026-03-12T18:25:12.818Z] , [INFO],  [sys-thread-15],  API - User unknown logged in from 10.0.0.5
+[2026-03-12T18:26:12.818Z] , [INFO],  [sys-thread-2],  Storage - Processing payment TXN-5068 for amount $3702
+[2026-03-12T18:27:12.818Z] , [INFO],  [sys-thread-4],  DB - User admin logged in from 192.168.1.1
+[2026-03-12T18:28:12.818Z] , [ERROR],  [sys-thread-1],  PaymentGateway - File doc_67.pdf uploaded successfully
+[2026-03-12T18:29:12.818Z] , [INFO],  [sys-thread-10],  DB - Timeout while calling external API Twilio
+[2026-03-12T18:30:12.818Z] , [ERROR],  [sys-thread-11],  PaymentGateway - Failed login attempt for user bob from 8.8.8.8
+[2026-03-12T18:31:12.818Z] , [INFO],  [sys-thread-18],  PaymentGateway - Failed login attempt for user bob from 8.8.8.8
+[2026-03-12T18:32:12.818Z] , [INFO],  [sys-thread-6],  API - User alice logged in from 10.0.0.5
+[2026-03-12T18:33:12.818Z] , [WARN],  [sys-thread-1],  PaymentGateway - Timeout while calling external API Twilio
+[2026-03-12T18:34:12.818Z] , [WARN],  [sys-thread-15],  DB - Timeout while calling external API SendGrid
+[2026-03-12T18:35:12.818Z] , [INFO],  [sys-thread-1],  AuthService - File doc_100.pdf uploaded successfully
+[2026-03-12T18:36:12.818Z] , [INFO],  [sys-thread-3],  PaymentGateway - Timeout while calling external API AWS
+[2026-03-12T18:37:12.818Z] , [INFO],  [sys-thread-14],  API - Database connection lost after 263ms
+[2026-03-12T18:38:12.818Z] , [ERROR],  [sys-thread-10],  PaymentGateway - Timeout while calling external API AWS
+[2026-03-12T18:39:12.818Z] , [INFO],  [sys-thread-17],  API - Processing payment TXN-8081 for amount $4010
+[2026-03-12T18:40:12.818Z] , [INFO],  [sys-thread-8],  API - User bob logged in from 8.8.8.8
+[2026-03-12T18:41:12.818Z] , [ERROR],  [sys-thread-3],  Storage - Database connection established after 493ms
+[2026-03-12T18:42:12.818Z] , [INFO],  [sys-thread-5],  API - User unknown logged in from 192.168.1.1
+[2026-03-12T18:43:12.818Z] , [INFO],  [sys-thread-11],  API - Timeout while calling external API SendGrid
+[2026-03-12T18:44:12.818Z] , [INFO],  [sys-thread-2],  Storage - Timeout while calling external API SendGrid
+[2026-03-12T18:45:12.818Z] , [INFO],  [sys-thread-11],  PaymentGateway - File doc_26.pdf uploaded successfully
+[2026-03-12T18:46:12.818Z] , [INFO],  [sys-thread-14],  DB - File doc_20.pdf uploaded successfully
+[2026-03-12T18:47:12.818Z] , [ERROR],  [sys-thread-10],  PaymentGateway - Processing payment TXN-7506 for amount $481
+[2026-03-12T18:48:12.818Z] , [INFO],  [sys-thread-14],  AuthService - Processing payment TXN-6715 for amount $3371
+[2026-03-12T18:49:12.818Z] , [INFO],  [sys-thread-1],  PaymentGateway - File doc_75.pdf uploaded successfully
+[2026-03-12T18:50:12.818Z] , [INFO],  [sys-thread-2],  API - Failed login attempt for user admin from 192.168.1.1
+[2026-03-12T18:51:12.818Z] , [INFO],  [sys-thread-17],  PaymentGateway - File doc_87.pdf uploaded successfully
+[2026-03-12T18:52:12.818Z] , [WARN],  [sys-thread-6],  AuthService - Timeout while calling external API AWS
+[2026-03-12T18:53:12.818Z] , [INFO],  [sys-thread-8],  PaymentGateway - File doc_87.pdf uploaded successfully
+[2026-03-12T18:54:12.818Z] , [WARN],  [sys-thread-8],  Storage - User alice logged in from 8.8.8.8
+[2026-03-12T18:55:12.818Z] , [INFO],  [sys-thread-12],  API - File doc_15.pdf uploaded successfully
+[2026-03-12T18:56:12.818Z] , [INFO],  [sys-thread-6],  API - File doc_11.pdf uploaded successfully
+[2026-03-12T18:57:12.818Z] , [INFO],  [sys-thread-19],  AuthService - Processing payment TXN-8268 for amount $3219
+[2026-03-12T18:58:12.818Z] , [WARN],  [sys-thread-12],  API - Database connection retry after 363ms
+[2026-03-12T18:59:12.818Z] , [WARN],  [sys-thread-15],  PaymentGateway - User unknown logged in from 10.0.0.5
+[2026-03-12T19:00:12.818Z] , [INFO],  [sys-thread-4],  AuthService - File doc_79.pdf uploaded successfully
+[2026-03-12T19:01:12.818Z] , [INFO],  [sys-thread-14],  PaymentGateway - Processing payment TXN-3208 for amount $2765
+[2026-03-12T19:02:12.818Z] , [INFO],  [sys-thread-3],  PaymentGateway - User unknown logged in from 192.168.1.1
+[2026-03-12T19:03:12.818Z] , [INFO],  [sys-thread-13],  DB - File doc_62.pdf uploaded successfully
+[2026-03-12T19:04:12.818Z] , [ERROR],  [sys-thread-4],  Storage - Processing payment TXN-4598 for amount $1455
+[2026-03-12T19:05:12.818Z] , [ERROR],  [sys-thread-8],  AuthService - Timeout while calling external API Twilio
+[2026-03-12T19:06:12.818Z] , [ERROR],  [sys-thread-8],  AuthService - User system logged in from 10.0.0.5
+[2026-03-12T19:07:12.818Z] , [INFO],  [sys-thread-9],  AuthService - Processing payment TXN-9322 for amount $4678
+[2026-03-12T19:08:12.818Z] , [INFO],  [sys-thread-11],  AuthService - Processing payment TXN-1216 for amount $3725
+[2026-03-12T19:09:12.818Z] , [INFO],  [sys-thread-14],  API - Failed login attempt for user system from 10.0.0.5
+[2026-03-12T19:10:12.818Z] , [INFO],  [sys-thread-15],  API - Database connection established after 25ms
+[2026-03-12T19:11:12.818Z] , [WARN],  [sys-thread-8],  PaymentGateway - Processing payment TXN-1216 for amount $3390
+[2026-03-12T19:12:12.818Z] , [INFO],  [sys-thread-18],  DB - Processing payment TXN-6127 for amount $572
+[2026-03-12T19:13:12.818Z] , [WARN],  [sys-thread-11],  API - Database connection lost after 348ms
+[2026-03-12T19:14:12.818Z] , [INFO],  [sys-thread-18],  API - Database connection retry after 224ms
+[2026-03-12T19:15:12.818Z] , [INFO],  [sys-thread-13],  API - Failed login attempt for user admin from 172.16.0.2
+[2026-03-12T19:16:12.818Z] , [INFO],  [sys-thread-16],  AuthService - Timeout while calling external API AWS
+[2026-03-12T19:17:12.818Z] , [WARN],  [sys-thread-3],  Storage - User system logged in from 10.0.0.5
+[2026-03-12T19:18:12.818Z] , [ERROR],  [sys-thread-1],  AuthService - Timeout while calling external API SendGrid
+[2026-03-12T19:19:12.818Z] , [INFO],  [sys-thread-12],  PaymentGateway - Failed login attempt for user unknown from 172.16.0.2
+[2026-03-12T19:20:12.818Z] , [INFO],  [sys-thread-14],  DB - Failed login attempt for user system from 172.16.0.2
+[2026-03-12T19:21:12.818Z] , [INFO],  [sys-thread-12],  AuthService - Timeout while calling external API Twilio
+[2026-03-12T19:22:12.818Z] , [INFO],  [sys-thread-6],  API - Timeout while calling external API Twilio
+[2026-03-12T19:23:12.818Z] , [WARN],  [sys-thread-2],  API - Timeout while calling external API Twilio
+[2026-03-12T19:24:12.818Z] , [WARN],  [sys-thread-1],  API - Timeout while calling external API SendGrid
+[2026-03-12T19:25:12.818Z] , [WARN],  [sys-thread-7],  Storage - User alice logged in from 192.168.1.1
+[2026-03-12T19:26:12.818Z] , [INFO],  [sys-thread-3],  PaymentGateway - User admin logged in from 172.16.0.2
+[2026-03-12T19:27:12.818Z] , [ERROR],  [sys-thread-8],  API - Processing payment TXN-3276 for amount $1925
+[2026-03-12T19:28:12.818Z] , [INFO],  [sys-thread-11],  Storage - Database connection retry after 346ms
+[2026-03-12T19:29:12.818Z] , [ERROR],  [sys-thread-16],  DB - User unknown logged in from 172.16.0.2
+[2026-03-12T19:30:12.818Z] , [ERROR],  [sys-thread-2],  AuthService - Database connection lost after 88ms
+[2026-03-12T19:31:12.818Z] , [INFO],  [sys-thread-12],  Storage - Failed login attempt for user unknown from 8.8.8.8
+[2026-03-12T19:32:12.818Z] , [INFO],  [sys-thread-10],  PaymentGateway - User alice logged in from 10.0.0.5
+[2026-03-12T19:33:12.818Z] , [INFO],  [sys-thread-5],  API - Timeout while calling external API SendGrid
+[2026-03-12T19:34:12.818Z] , [ERROR],  [sys-thread-10],  DB - Database connection lost after 444ms
+[2026-03-12T19:35:12.818Z] , [ERROR],  [sys-thread-2],  Storage - User system logged in from 192.168.1.1
+[2026-03-12T19:36:12.818Z] , [INFO],  [sys-thread-2],  Storage - Failed login attempt for user admin from 10.0.0.5
+[2026-03-12T19:37:12.818Z] , [WARN],  [sys-thread-12],  AuthService - Timeout while calling external API AWS
+[2026-03-12T19:38:12.818Z] , [INFO],  [sys-thread-16],  DB - Timeout while calling external API Twilio
+[2026-03-12T19:39:12.818Z] , [INFO],  [sys-thread-17],  AuthService - User admin logged in from 172.16.0.2
+[2026-03-12T19:40:12.818Z] , [ERROR],  [sys-thread-4],  PaymentGateway - User bob logged in from 172.16.0.2
+[2026-03-12T19:41:12.818Z] , [INFO],  [sys-thread-14],  API - Processing payment TXN-2660 for amount $4953
+[2026-03-12T19:42:12.818Z] , [INFO],  [sys-thread-4],  Storage - File doc_39.pdf uploaded successfully
+[2026-03-12T19:43:12.818Z] , [WARN],  [sys-thread-12],  Storage - Timeout while calling external API Stripe
+[2026-03-12T19:44:12.818Z] , [WARN],  [sys-thread-11],  AuthService - Processing payment TXN-9575 for amount $791
+[2026-03-12T19:45:12.818Z] , [INFO],  [sys-thread-18],  API - Failed login attempt for user bob from 192.168.1.1
+[2026-03-12T19:46:12.818Z] , [INFO],  [sys-thread-11],  DB - Timeout while calling external API Stripe
+[2026-03-12T19:47:12.818Z] , [ERROR],  [sys-thread-14],  PaymentGateway - File doc_39.pdf uploaded successfully
+[2026-03-12T19:48:12.818Z] , [INFO],  [sys-thread-11],  Storage - Failed login attempt for user bob from 172.16.0.2
+[2026-03-12T19:49:12.818Z] , [ERROR],  [sys-thread-1],  API - Processing payment TXN-2047 for amount $3598
+[2026-03-12T19:50:12.818Z] , [INFO],  [sys-thread-1],  PaymentGateway - Processing payment TXN-4212 for amount $1715
+[2026-03-12T19:51:12.818Z] , [ERROR],  [sys-thread-17],  Storage - Processing payment TXN-8575 for amount $3725
+[2026-03-12T19:52:12.818Z] , [ERROR],  [sys-thread-8],  Storage - File doc_100.pdf uploaded successfully
+[2026-03-12T19:53:12.818Z] , [INFO],  [sys-thread-19],  PaymentGateway - Processing payment TXN-4219 for amount $1851
+[2026-03-12T19:54:12.818Z] , [INFO],  [sys-thread-9],  DB - Timeout while calling external API AWS
+[2026-03-12T19:55:12.818Z] , [ERROR],  [sys-thread-13],  PaymentGateway - User unknown logged in from 10.0.0.5
+[2026-03-12T19:56:12.818Z] , [ERROR],  [sys-thread-12],  Storage - Database connection lost after 377ms
+[2026-03-12T19:57:12.818Z] , [INFO],  [sys-thread-13],  PaymentGateway - Failed login attempt for user admin from 10.0.0.5
+[2026-03-12T19:58:12.818Z] , [INFO],  [sys-thread-8],  AuthService - Database connection lost after 454ms
+[2026-03-12T19:59:12.818Z] , [INFO],  [sys-thread-11],  Storage - Processing payment TXN-3076 for amount $847
+[2026-03-12T20:00:12.818Z] , [INFO],  [sys-thread-2],  Storage - User unknown logged in from 172.16.0.2
+[2026-03-12T20:01:12.818Z] , [INFO],  [sys-thread-13],  PaymentGateway - File doc_12.pdf uploaded successfully
+[2026-03-12T20:02:12.818Z] , [INFO],  [sys-thread-9],  Storage - Database connection lost after 192ms
+[2026-03-12T20:03:12.818Z] , [ERROR],  [sys-thread-10],  PaymentGateway - Database connection lost after 50ms
+[2026-03-12T20:04:12.818Z] , [INFO],  [sys-thread-12],  PaymentGateway - Processing payment TXN-2662 for amount $143
+[2026-03-12T20:05:12.818Z] , [INFO],  [sys-thread-20],  AuthService - Timeout while calling external API SendGrid
+[2026-03-12T20:06:12.818Z] , [INFO],  [sys-thread-3],  DB - Timeout while calling external API AWS
+[2026-03-12T20:07:12.818Z] , [WARN],  [sys-thread-15],  AuthService - Processing payment TXN-3430 for amount $3384
+[2026-03-12T20:08:12.818Z] , [INFO],  [sys-thread-8],  AuthService - Database connection lost after 299ms
+[2026-03-12T20:09:12.818Z] , [INFO],  [sys-thread-5],  Storage - Failed login attempt for user system from 10.0.0.5
+[2026-03-12T20:10:12.818Z] , [ERROR],  [sys-thread-2],  DB - Failed login attempt for user bob from 172.16.0.2
+[2026-03-12T20:11:12.818Z] , [INFO],  [sys-thread-4],  API - User system logged in from 8.8.8.8
+[2026-03-12T20:12:12.818Z] , [INFO],  [sys-thread-9],  DB - Timeout while calling external API Stripe
+[2026-03-12T20:13:12.818Z] , [ERROR],  [sys-thread-16],  AuthService - Processing payment TXN-8848 for amount $440
+[2026-03-12T20:14:12.818Z] , [INFO],  [sys-thread-5],  API - Timeout while calling external API SendGrid
+[2026-03-12T20:15:12.818Z] , [ERROR],  [sys-thread-15],  DB - Database connection retry after 120ms
+[2026-03-12T20:16:12.818Z] , [INFO],  [sys-thread-10],  PaymentGateway - Database connection established after 97ms
+[2026-03-12T20:17:12.818Z] , [ERROR],  [sys-thread-6],  DB - User bob logged in from 172.16.0.2
+[2026-03-12T20:18:12.818Z] , [INFO],  [sys-thread-20],  API - Failed login attempt for user admin from 172.16.0.2
+[2026-03-12T20:19:12.818Z] , [INFO],  [sys-thread-12],  Storage - Database connection lost after 35ms
+[2026-03-12T20:20:12.818Z] , [INFO],  [sys-thread-1],  AuthService - Processing payment TXN-2412 for amount $96
+[2026-03-12T20:21:12.818Z] , [INFO],  [sys-thread-6],  AuthService - User bob logged in from 8.8.8.8
+[2026-03-12T20:22:12.818Z] , [WARN],  [sys-thread-9],  AuthService - User system logged in from 10.0.0.5
+[2026-03-12T20:23:12.818Z] , [WARN],  [sys-thread-10],  DB - Processing payment TXN-1574 for amount $2202
+[2026-03-12T20:24:12.818Z] , [INFO],  [sys-thread-4],  API - Failed login attempt for user unknown from 10.0.0.5
+[2026-03-12T20:25:12.818Z] , [INFO],  [sys-thread-18],  DB - Database connection established after 149ms
+[2026-03-12T20:26:12.818Z] , [ERROR],  [sys-thread-7],  DB - File doc_58.pdf uploaded successfully
+[2026-03-12T20:27:12.818Z] , [ERROR],  [sys-thread-10],  DB - Processing payment TXN-9535 for amount $363
+[2026-03-12T20:28:12.818Z] , [WARN],  [sys-thread-13],  DB - User admin logged in from 172.16.0.2
+[2026-03-12T20:29:12.818Z] , [WARN],  [sys-thread-3],  DB - User alice logged in from 172.16.0.2
+[2026-03-12T20:30:12.818Z] , [ERROR],  [sys-thread-12],  PaymentGateway - Failed login attempt for user unknown from 172.16.0.2
+[2026-03-12T20:31:12.818Z] , [ERROR],  [sys-thread-1],  AuthService - Timeout while calling external API Twilio
+[2026-03-12T20:32:12.818Z] , [INFO],  [sys-thread-20],  Storage - Failed login attempt for user bob from 192.168.1.1
+[2026-03-12T20:33:12.818Z] , [WARN],  [sys-thread-15],  API - Timeout while calling external API SendGrid
+[2026-03-12T20:34:12.818Z] , [WARN],  [sys-thread-10],  Storage - Processing payment TXN-6229 for amount $2096
+[2026-03-12T20:35:12.818Z] , [WARN],  [sys-thread-9],  API - User admin logged in from 10.0.0.5
+[2026-03-12T20:36:12.818Z] , [INFO],  [sys-thread-3],  DB - Failed login attempt for user bob from 8.8.8.8
+[2026-03-12T20:37:12.818Z] , [ERROR],  [sys-thread-1],  API - Processing payment TXN-1959 for amount $1610
+[2026-03-12T20:38:12.818Z] , [INFO],  [sys-thread-8],  DB - Timeout while calling external API Stripe
+[2026-03-12T20:39:12.818Z] , [WARN],  [sys-thread-9],  AuthService - File doc_11.pdf uploaded successfully
+[2026-03-12T20:40:12.818Z] , [INFO],  [sys-thread-3],  PaymentGateway - Timeout while calling external API AWS
+[2026-03-12T20:41:12.818Z] , [INFO],  [sys-thread-20],  Storage - User bob logged in from 172.16.0.2
+[2026-03-12T20:42:12.818Z] , [WARN],  [sys-thread-6],  PaymentGateway - Timeout while calling external API SendGrid
+[2026-03-12T20:43:12.818Z] , [INFO],  [sys-thread-14],  AuthService - Failed login attempt for user system from 192.168.1.1
+[2026-03-12T20:44:12.818Z] , [INFO],  [sys-thread-4],  AuthService - Database connection lost after 301ms
+[2026-03-12T20:45:12.818Z] , [INFO],  [sys-thread-8],  API - Timeout while calling external API Stripe
+[2026-03-12T20:46:12.818Z] , [INFO],  [sys-thread-11],  Storage - Timeout while calling external API AWS
+[2026-03-12T20:47:12.818Z] , [INFO],  [sys-thread-19],  Storage - User alice logged in from 10.0.0.5
+[2026-03-12T20:48:12.818Z] , [INFO],  [sys-thread-12],  DB - Timeout while calling external API Stripe
+[2026-03-12T20:49:12.818Z] , [INFO],  [sys-thread-2],  PaymentGateway - File doc_13.pdf uploaded successfully
+[2026-03-12T20:50:12.818Z] , [INFO],  [sys-thread-13],  DB - File doc_6.pdf uploaded successfully
+[2026-03-12T20:51:12.818Z] , [INFO],  [sys-thread-10],  PaymentGateway - Failed login attempt for user system from 10.0.0.5
+[2026-03-12T20:52:12.818Z] , [INFO],  [sys-thread-10],  API - User bob logged in from 10.0.0.5
+[2026-03-12T20:53:12.818Z] , [INFO],  [sys-thread-11],  Storage - Failed login attempt for user system from 10.0.0.5
+[2026-03-12T20:54:12.818Z] , [INFO],  [sys-thread-1],  DB - File doc_67.pdf uploaded successfully
+[2026-03-12T20:55:12.818Z] , [WARN],  [sys-thread-16],  Storage - Database connection established after 134ms
+[2026-03-12T20:56:12.818Z] , [INFO],  [sys-thread-17],  AuthService - Failed login attempt for user unknown from 10.0.0.5
+[2026-03-12T20:57:12.818Z] , [ERROR],  [sys-thread-12],  API - Database connection established after 218ms
+[2026-03-12T20:58:12.818Z] , [ERROR],  [sys-thread-17],  AuthService - File doc_52.pdf uploaded successfully
+[2026-03-12T20:59:12.818Z] , [INFO],  [sys-thread-17],  DB - Timeout while calling external API Stripe
+[2026-03-12T21:00:12.818Z] , [WARN],  [sys-thread-11],  PaymentGateway - File doc_5.pdf uploaded successfully
+[2026-03-12T21:01:12.818Z] , [WARN],  [sys-thread-18],  API - User alice logged in from 192.168.1.1
+[2026-03-12T21:02:12.818Z] , [INFO],  [sys-thread-15],  PaymentGateway - Database connection retry after 401ms
+[2026-03-12T21:03:12.818Z] , [WARN],  [sys-thread-18],  AuthService - File doc_5.pdf uploaded successfully
+[2026-03-12T21:04:12.818Z] , [INFO],  [sys-thread-4],  PaymentGateway - User bob logged in from 172.16.0.2
+[2026-03-12T21:05:12.818Z] , [INFO],  [sys-thread-5],  PaymentGateway - File doc_42.pdf uploaded successfully
+[2026-03-12T21:06:12.818Z] , [WARN],  [sys-thread-10],  Storage - User admin logged in from 192.168.1.1
+[2026-03-12T21:07:12.818Z] , [WARN],  [sys-thread-1],  Storage - Processing payment TXN-7309 for amount $4218
+[2026-03-12T21:08:12.818Z] , [ERROR],  [sys-thread-4],  DB - Timeout while calling external API AWS
+[2026-03-12T21:09:12.818Z] , [WARN],  [sys-thread-14],  AuthService - Timeout while calling external API AWS
+[2026-03-12T21:10:12.818Z] , [INFO],  [sys-thread-7],  AuthService - Timeout while calling external API Twilio
+[2026-03-12T21:11:12.818Z] , [INFO],  [sys-thread-20],  PaymentGateway - File doc_95.pdf uploaded successfully
+[2026-03-12T21:12:12.818Z] , [INFO],  [sys-thread-4],  PaymentGateway - Processing payment TXN-8257 for amount $3988
+[2026-03-12T21:13:12.818Z] , [WARN],  [sys-thread-2],  API - File doc_51.pdf uploaded successfully
+[2026-03-12T21:14:12.818Z] , [WARN],  [sys-thread-9],  API - Database connection established after 325ms
+[2026-03-12T21:15:12.818Z] , [WARN],  [sys-thread-14],  PaymentGateway - File doc_24.pdf uploaded successfully
+[2026-03-12T21:16:12.818Z] , [INFO],  [sys-thread-16],  API - User unknown logged in from 192.168.1.1
+[2026-03-12T21:17:12.818Z] , [INFO],  [sys-thread-15],  PaymentGateway - Processing payment TXN-8774 for amount $3864
+[2026-03-12T21:18:12.818Z] , [INFO],  [sys-thread-13],  API - File doc_42.pdf uploaded successfully
+[2026-03-12T21:19:12.818Z] , [INFO],  [sys-thread-10],  DB - Processing payment TXN-6946 for amount $2787
+[2026-03-12T21:20:12.818Z] , [WARN],  [sys-thread-20],  DB - Database connection retry after 381ms
+[2026-03-12T21:21:12.818Z] , [INFO],  [sys-thread-5],  PaymentGateway - Processing payment TXN-5134 for amount $1918
+[2026-03-12T21:22:12.818Z] , [INFO],  [sys-thread-5],  PaymentGateway - Database connection retry after 371ms
+[2026-03-12T21:23:12.818Z] , [INFO],  [sys-thread-13],  Storage - Database connection established after 445ms
+[2026-03-12T21:24:12.818Z] , [INFO],  [sys-thread-18],  PaymentGateway - Processing payment TXN-2082 for amount $2636
+[2026-03-12T21:25:12.818Z] , [INFO],  [sys-thread-17],  AuthService - File doc_41.pdf uploaded successfully
+[2026-03-12T21:26:12.818Z] , [WARN],  [sys-thread-14],  PaymentGateway - File doc_7.pdf uploaded successfully
+[2026-03-12T21:27:12.818Z] , [ERROR],  [sys-thread-20],  API - User bob logged in from 10.0.0.5
+[2026-03-12T21:28:12.818Z] , [INFO],  [sys-thread-18],  PaymentGateway - Processing payment TXN-8926 for amount $4196
+[2026-03-12T21:29:12.818Z] , [INFO],  [sys-thread-14],  AuthService - Timeout while calling external API SendGrid
+[2026-03-12T21:30:12.818Z] , [INFO],  [sys-thread-13],  AuthService - Database connection established after 265ms
+[2026-03-12T21:31:12.818Z] , [INFO],  [sys-thread-19],  DB - Processing payment TXN-6032 for amount $2717
+[2026-03-12T21:32:12.818Z] , [WARN],  [sys-thread-2],  AuthService - Failed login attempt for user unknown from 10.0.0.5
+[2026-03-12T21:33:12.818Z] , [WARN],  [sys-thread-12],  API - Processing payment TXN-3772 for amount $3293
+[2026-03-12T21:34:12.818Z] , [INFO],  [sys-thread-7],  API - Processing payment TXN-4438 for amount $273
+[2026-03-12T21:35:12.818Z] , [WARN],  [sys-thread-14],  Storage - Timeout while calling external API AWS
+[2026-03-12T21:36:12.818Z] , [ERROR],  [sys-thread-20],  Storage - Processing payment TXN-9706 for amount $2712
+[2026-03-12T21:37:12.818Z] , [WARN],  [sys-thread-3],  AuthService - Failed login attempt for user admin from 192.168.1.1
+[2026-03-12T21:38:12.818Z] , [INFO],  [sys-thread-18],  DB - Database connection retry after 495ms
+[2026-03-12T21:39:12.818Z] , [INFO],  [sys-thread-14],  API - User bob logged in from 172.16.0.2
+[2026-03-12T21:40:12.818Z] , [INFO],  [sys-thread-16],  API - Failed login attempt for user bob from 192.168.1.1
+[2026-03-12T21:41:12.818Z] , [INFO],  [sys-thread-16],  Storage - Timeout while calling external API Stripe
+[2026-03-12T21:42:12.818Z] , [INFO],  [sys-thread-13],  DB - Database connection established after 113ms
+[2026-03-12T21:43:12.818Z] , [ERROR],  [sys-thread-14],  Storage - User system logged in from 10.0.0.5
+[2026-03-12T21:44:12.818Z] , [WARN],  [sys-thread-8],  Storage - User admin logged in from 192.168.1.1
+[2026-03-12T21:45:12.818Z] , [INFO],  [sys-thread-10],  Storage - Processing payment TXN-8207 for amount $2535
+[2026-03-12T21:46:12.818Z] , [INFO],  [sys-thread-2],  DB - Timeout while calling external API AWS
+[2026-03-12T21:47:12.818Z] , [ERROR],  [sys-thread-4],  API - Processing payment TXN-5357 for amount $4904
+[2026-03-12T21:48:12.818Z] , [WARN],  [sys-thread-13],  DB - Timeout while calling external API Twilio
+[2026-03-12T21:49:12.818Z] , [WARN],  [sys-thread-7],  DB - Timeout while calling external API AWS
+[2026-03-12T21:50:12.818Z] , [ERROR],  [sys-thread-16],  API - Timeout while calling external API SendGrid
+[2026-03-12T21:51:12.818Z] , [INFO],  [sys-thread-16],  PaymentGateway - Timeout while calling external API SendGrid
+[2026-03-12T21:52:12.818Z] , [ERROR],  [sys-thread-3],  API - User unknown logged in from 8.8.8.8
+[2026-03-12T21:53:12.818Z] , [WARN],  [sys-thread-3],  PaymentGateway - Timeout while calling external API AWS
+[2026-03-12T21:54:12.818Z] , [INFO],  [sys-thread-2],  Storage - File doc_67.pdf uploaded successfully
+[2026-03-12T21:55:12.818Z] , [ERROR],  [sys-thread-10],  Storage - Failed login attempt for user bob from 192.168.1.1
+[2026-03-12T21:56:12.818Z] , [INFO],  [sys-thread-14],  API - Database connection lost after 142ms
+[2026-03-12T21:57:12.818Z] , [WARN],  [sys-thread-17],  DB - File doc_81.pdf uploaded successfully
+[2026-03-12T21:58:12.818Z] , [INFO],  [sys-thread-9],  API - Timeout while calling external API SendGrid
+[2026-03-12T21:59:12.818Z] , [WARN],  [sys-thread-9],  Storage - Processing payment TXN-4547 for amount $2980
+[2026-03-12T22:00:12.818Z] , [INFO],  [sys-thread-4],  API - Timeout while calling external API AWS
+[2026-03-12T22:01:12.818Z] , [INFO],  [sys-thread-9],  API - Timeout while calling external API SendGrid
+[2026-03-12T22:02:12.818Z] , [WARN],  [sys-thread-9],  AuthService - Timeout while calling external API Twilio
+[2026-03-12T22:03:12.818Z] , [WARN],  [sys-thread-15],  DB - Processing payment TXN-7773 for amount $1357
+[2026-03-12T22:04:12.818Z] , [WARN],  [sys-thread-4],  DB - Database connection established after 258ms
+[2026-03-12T22:05:12.818Z] , [INFO],  [sys-thread-12],  DB - File doc_19.pdf uploaded successfully
+[2026-03-12T22:06:12.818Z] , [INFO],  [sys-thread-4],  Storage - Database connection lost after 30ms
+[2026-03-12T22:07:12.818Z] , [INFO],  [sys-thread-13],  AuthService - Failed login attempt for user system from 10.0.0.5
+[2026-03-12T22:08:12.818Z] , [INFO],  [sys-thread-17],  AuthService - Processing payment TXN-1124 for amount $4031
+[2026-03-12T22:09:12.818Z] , [INFO],  [sys-thread-9],  PaymentGateway - Database connection lost after 284ms
+[2026-03-12T22:10:12.818Z] , [INFO],  [sys-thread-20],  AuthService - Database connection retry after 22ms
+[2026-03-12T22:11:12.818Z] , [INFO],  [sys-thread-13],  DB - User bob logged in from 8.8.8.8
+[2026-03-12T22:12:12.818Z] , [WARN],  [sys-thread-6],  PaymentGateway - Failed login attempt for user alice from 172.16.0.2
+[2026-03-12T22:13:12.818Z] , [INFO],  [sys-thread-12],  DB - Timeout while calling external API Stripe
+[2026-03-12T22:14:12.818Z] , [WARN],  [sys-thread-18],  PaymentGateway - Database connection established after 373ms
+[2026-03-12T22:15:12.818Z] , [INFO],  [sys-thread-13],  Storage - Database connection retry after 368ms
+[2026-03-12T22:16:12.818Z] , [INFO],  [sys-thread-4],  AuthService - Database connection established after 398ms
+[2026-03-12T22:17:12.818Z] , [WARN],  [sys-thread-7],  API - Timeout while calling external API AWS
+[2026-03-12T22:18:12.818Z] , [INFO],  [sys-thread-5],  AuthService - File doc_61.pdf uploaded successfully
+[2026-03-12T22:19:12.818Z] , [INFO],  [sys-thread-4],  AuthService - Processing payment TXN-3623 for amount $4783
+[2026-03-12T22:20:12.818Z] , [ERROR],  [sys-thread-10],  API - Database connection retry after 79ms
+[2026-03-12T22:21:12.818Z] , [INFO],  [sys-thread-18],  Storage - Failed login attempt for user bob from 8.8.8.8
+[2026-03-12T22:22:12.818Z] , [INFO],  [sys-thread-2],  DB - Timeout while calling external API AWS
+[2026-03-12T22:23:12.818Z] , [ERROR],  [sys-thread-2],  AuthService - User bob logged in from 192.168.1.1
+[2026-03-12T22:24:12.818Z] , [INFO],  [sys-thread-9],  DB - Timeout while calling external API Stripe
+[2026-03-12T22:25:12.818Z] , [WARN],  [sys-thread-17],  DB - Database connection retry after 345ms
+[2026-03-12T22:26:12.818Z] , [INFO],  [sys-thread-20],  AuthService - Failed login attempt for user bob from 172.16.0.2
+[2026-03-12T22:27:12.818Z] , [INFO],  [sys-thread-11],  PaymentGateway - Timeout while calling external API Stripe
+[2026-03-12T22:28:12.818Z] , [INFO],  [sys-thread-5],  AuthService - Database connection established after 392ms
+[2026-03-12T22:29:12.818Z] , [INFO],  [sys-thread-20],  PaymentGateway - Database connection retry after 416ms
+[2026-03-12T22:30:12.818Z] , [INFO],  [sys-thread-1],  API - Failed login attempt for user bob from 8.8.8.8
+[2026-03-12T22:31:12.818Z] , [WARN],  [sys-thread-20],  Storage - Database connection retry after 113ms
+[2026-03-12T22:32:12.818Z] , [INFO],  [sys-thread-3],  DB - User alice logged in from 172.16.0.2
+[2026-03-12T22:33:12.818Z] , [INFO],  [sys-thread-4],  Storage - Processing payment TXN-7369 for amount $3081
+[2026-03-12T22:34:12.818Z] , [INFO],  [sys-thread-15],  DB - Failed login attempt for user admin from 10.0.0.5
+[2026-03-12T22:35:12.818Z] , [INFO],  [sys-thread-16],  DB - Database connection retry after 262ms
+[2026-03-12T22:36:12.818Z] , [INFO],  [sys-thread-14],  Storage - Failed login attempt for user bob from 192.168.1.1
+[2026-03-12T22:37:12.818Z] , [INFO],  [sys-thread-15],  DB - User unknown logged in from 192.168.1.1
+[2026-03-12T22:38:12.818Z] , [INFO],  [sys-thread-11],  DB - Processing payment TXN-1272 for amount $2985
+[2026-03-12T22:39:12.818Z] , [INFO],  [sys-thread-13],  PaymentGateway - Database connection lost after 227ms
+[2026-03-12T22:40:12.818Z] , [ERROR],  [sys-thread-3],  AuthService - Processing payment TXN-9793 for amount $598
+[2026-03-12T22:41:12.818Z] , [INFO],  [sys-thread-9],  Storage - Database connection established after 490ms
+[2026-03-12T22:42:12.818Z] , [INFO],  [sys-thread-17],  DB - Database connection established after 347ms
+[2026-03-12T22:43:12.818Z] , [INFO],  [sys-thread-17],  AuthService - User system logged in from 10.0.0.5
+[2026-03-12T22:44:12.818Z] , [INFO],  [sys-thread-3],  API - Failed login attempt for user bob from 192.168.1.1
+[2026-03-12T22:45:12.818Z] , [INFO],  [sys-thread-19],  Storage - Database connection lost after 187ms
+[2026-03-12T22:46:12.818Z] , [INFO],  [sys-thread-7],  PaymentGateway - User admin logged in from 10.0.0.5
+[2026-03-12T22:47:12.818Z] , [ERROR],  [sys-thread-8],  DB - User alice logged in from 192.168.1.1
+[2026-03-12T22:48:12.818Z] , [ERROR],  [sys-thread-14],  DB - Database connection lost after 473ms
+[2026-03-12T22:49:12.818Z] , [WARN],  [sys-thread-6],  Storage - Processing payment TXN-9521 for amount $4573
+[2026-03-12T22:50:12.818Z] , [INFO],  [sys-thread-9],  API - File doc_60.pdf uploaded successfully
+[2026-03-12T22:51:12.818Z] , [INFO],  [sys-thread-10],  Storage - Failed login attempt for user bob from 172.16.0.2
+[2026-03-12T22:52:12.818Z] , [INFO],  [sys-thread-2],  API - Database connection established after 288ms
+[2026-03-12T22:53:12.818Z] , [ERROR],  [sys-thread-6],  API - Timeout while calling external API SendGrid
+[2026-03-12T22:54:12.818Z] , [INFO],  [sys-thread-9],  DB - Processing payment TXN-8288 for amount $918
+[2026-03-12T22:55:12.818Z] , [ERROR],  [sys-thread-6],  Storage - File doc_32.pdf uploaded successfully
+[2026-03-12T22:56:12.818Z] , [WARN],  [sys-thread-2],  PaymentGateway - Database connection retry after 437ms
+[2026-03-12T22:57:12.818Z] , [INFO],  [sys-thread-6],  AuthService - Failed login attempt for user bob from 192.168.1.1
+[2026-03-12T22:58:12.818Z] , [INFO],  [sys-thread-10],  AuthService - File doc_35.pdf uploaded successfully
+[2026-03-12T22:59:12.818Z] , [INFO],  [sys-thread-4],  API - Timeout while calling external API SendGrid
+[2026-03-12T23:00:12.818Z] , [INFO],  [sys-thread-1],  Storage - Database connection established after 122ms
+[2026-03-12T23:01:12.818Z] , [INFO],  [sys-thread-14],  API - User unknown logged in from 192.168.1.1
+[2026-03-12T23:02:12.818Z] , [WARN],  [sys-thread-14],  Storage - File doc_2.pdf uploaded successfully
+[2026-03-12T23:03:12.818Z] , [ERROR],  [sys-thread-13],  AuthService - Failed login attempt for user admin from 192.168.1.1
+[2026-03-12T23:04:12.818Z] , [INFO],  [sys-thread-17],  DB - User bob logged in from 8.8.8.8
+[2026-03-12T23:05:12.818Z] , [WARN],  [sys-thread-10],  AuthService - Processing payment TXN-5180 for amount $4600
+[2026-03-12T23:06:12.818Z] , [INFO],  [sys-thread-4],  Storage - Failed login attempt for user admin from 172.16.0.2
+[2026-03-12T23:07:12.818Z] , [INFO],  [sys-thread-9],  DB - Database connection retry after 14ms
+[2026-03-12T23:08:12.818Z] , [WARN],  [sys-thread-6],  PaymentGateway - Timeout while calling external API AWS
+[2026-03-12T23:09:12.818Z] , [WARN],  [sys-thread-9],  AuthService - Database connection retry after 87ms
+[2026-03-12T23:10:12.818Z] , [ERROR],  [sys-thread-6],  Storage - Database connection established after 90ms
+[2026-03-12T23:11:12.818Z] , [INFO],  [sys-thread-9],  Storage - User system logged in from 8.8.8.8
+[2026-03-12T23:12:12.818Z] , [INFO],  [sys-thread-17],  AuthService - Failed login attempt for user alice from 192.168.1.1
+[2026-03-12T23:13:12.818Z] , [INFO],  [sys-thread-8],  PaymentGateway - Database connection lost after 199ms
+[2026-03-12T23:14:12.818Z] , [INFO],  [sys-thread-17],  DB - File doc_36.pdf uploaded successfully
+[2026-03-12T23:15:12.818Z] , [INFO],  [sys-thread-7],  DB - Processing payment TXN-5067 for amount $1573
+[2026-03-12T23:16:12.818Z] , [INFO],  [sys-thread-20],  DB - Database connection retry after 481ms
+[2026-03-12T23:17:12.818Z] , [ERROR],  [sys-thread-2],  DB - Timeout while calling external API AWS
+[2026-03-12T23:18:12.818Z] , [ERROR],  [sys-thread-2],  PaymentGateway - Timeout while calling external API Stripe
+[2026-03-12T23:19:12.818Z] , [ERROR],  [sys-thread-1],  AuthService - Timeout while calling external API Stripe
+[2026-03-12T23:20:12.818Z] , [ERROR],  [sys-thread-19],  PaymentGateway - Timeout while calling external API Twilio
+[2026-03-12T23:21:12.818Z] , [ERROR],  [sys-thread-12],  AuthService - Timeout while calling external API SendGrid
+[2026-03-12T23:22:12.818Z] , [ERROR],  [sys-thread-1],  Storage - Timeout while calling external API Twilio
+[2026-03-12T23:23:12.818Z] , [ERROR],  [sys-thread-17],  API - Timeout while calling external API Twilio
+[2026-03-12T23:24:12.818Z] , [ERROR],  [sys-thread-19],  Storage - Timeout while calling external API Twilio
+[2026-03-12T23:25:12.818Z] , [ERROR],  [sys-thread-20],  AuthService - Timeout while calling external API AWS
+[2026-03-12T23:26:12.818Z] , [ERROR],  [sys-thread-19],  API - Timeout while calling external API AWS
+[2026-03-12T23:27:12.818Z] , [ERROR],  [sys-thread-12],  PaymentGateway - Timeout while calling external API Twilio
+[2026-03-12T23:28:12.818Z] , [ERROR],  [sys-thread-1],  AuthService - Timeout while calling external API Stripe
+[2026-03-12T23:29:12.818Z] , [ERROR],  [sys-thread-16],  PaymentGateway - Timeout while calling external API Twilio
+[2026-03-12T23:30:12.818Z] , [ERROR],  [sys-thread-4],  API - Timeout while calling external API Stripe
+[2026-03-12T23:31:12.818Z] , [ERROR],  [sys-thread-3],  Storage - Timeout while calling external API SendGrid
+[2026-03-12T23:32:12.818Z] , [ERROR],  [sys-thread-4],  PaymentGateway - Timeout while calling external API Twilio
+[2026-03-12T23:33:12.818Z] , [ERROR],  [sys-thread-19],  Storage - Timeout while calling external API Twilio
+[2026-03-12T23:34:12.818Z] , [ERROR],  [sys-thread-12],  PaymentGateway - Timeout while calling external API SendGrid
+[2026-03-12T23:35:12.818Z] , [ERROR],  [sys-thread-19],  AuthService - Timeout while calling external API Stripe
+[2026-03-12T23:36:12.818Z] , [ERROR],  [sys-thread-8],  DB - Timeout while calling external API AWS
+[2026-03-12T23:37:12.818Z] , [ERROR],  [sys-thread-4],  DB - Timeout while calling external API Stripe
+[2026-03-12T23:38:12.818Z] , [ERROR],  [sys-thread-1],  PaymentGateway - Timeout while calling external API SendGrid
+[2026-03-12T23:39:12.818Z] , [ERROR],  [sys-thread-16],  API - Timeout while calling external API AWS
+[2026-03-12T23:40:12.818Z] , [ERROR],  [sys-thread-9],  PaymentGateway - Timeout while calling external API SendGrid
+[2026-03-12T23:41:12.818Z] , [ERROR],  [sys-thread-11],  API - Timeout while calling external API AWS
+[2026-03-12T23:42:12.818Z] , [ERROR],  [sys-thread-9],  DB - Timeout while calling external API AWS
+[2026-03-12T23:43:12.818Z] , [ERROR],  [sys-thread-3],  DB - Timeout while calling external API AWS
+[2026-03-12T23:44:12.818Z] , [ERROR],  [sys-thread-2],  DB - Timeout while calling external API Stripe
+[2026-03-12T23:45:12.818Z] , [ERROR],  [sys-thread-2],  PaymentGateway - Timeout while calling external API Twilio
+[2026-03-12T23:46:12.818Z] , [ERROR],  [sys-thread-7],  PaymentGateway - Timeout while calling external API AWS
+[2026-03-12T23:47:12.818Z] , [ERROR],  [sys-thread-8],  AuthService - Timeout while calling external API SendGrid
+[2026-03-12T23:48:12.818Z] , [ERROR],  [sys-thread-2],  DB - Timeout while calling external API SendGrid
+[2026-03-12T23:49:12.818Z] , [ERROR],  [sys-thread-19],  AuthService - Timeout while calling external API Stripe
+[2026-03-12T23:50:12.818Z] , [ERROR],  [sys-thread-2],  DB - Timeout while calling external API AWS
+[2026-03-12T23:51:12.818Z] , [ERROR],  [sys-thread-1],  PaymentGateway - Timeout while calling external API AWS
+[2026-03-12T23:52:12.818Z] , [ERROR],  [sys-thread-3],  PaymentGateway - Timeout while calling external API Twilio
+[2026-03-12T23:53:12.818Z] , [ERROR],  [sys-thread-15],  API - Timeout while calling external API Twilio
+[2026-03-12T23:54:12.818Z] , [ERROR],  [sys-thread-10],  API - Timeout while calling external API Twilio
+[2026-03-12T23:55:12.818Z] , [ERROR],  [sys-thread-16],  AuthService - Timeout while calling external API Stripe
+[2026-03-12T23:56:12.818Z] , [ERROR],  [sys-thread-16],  Storage - Timeout while calling external API AWS
+[2026-03-12T23:57:12.818Z] , [ERROR],  [sys-thread-14],  AuthService - Timeout while calling external API Twilio
+[2026-03-12T23:58:12.818Z] , [ERROR],  [sys-thread-2],  API - Timeout while calling external API AWS
+[2026-03-12T23:59:12.818Z] , [ERROR],  [sys-thread-3],  DB - Timeout while calling external API AWS
+[2026-03-13T00:00:12.818Z] , [ERROR],  [sys-thread-12],  DB - Timeout while calling external API AWS
+[2026-03-13T00:01:12.818Z] , [ERROR],  [sys-thread-11],  API - Timeout while calling external API SendGrid
+[2026-03-13T00:02:12.818Z] , [ERROR],  [sys-thread-5],  Storage - Timeout while calling external API Twilio
+[2026-03-13T00:03:12.818Z] , [ERROR],  [sys-thread-16],  DB - Timeout while calling external API Stripe
+[2026-03-13T00:04:12.818Z] , [ERROR],  [sys-thread-10],  API - Timeout while calling external API AWS
+[2026-03-13T00:05:12.818Z] , [ERROR],  [sys-thread-18],  API - Timeout while calling external API Stripe
+[2026-03-13T00:06:12.818Z] , [INFO],  [sys-thread-10],  AuthService - Failed login attempt for user alice from 8.8.8.8
+[2026-03-13T00:07:12.818Z] , [INFO],  [sys-thread-20],  AuthService - Timeout while calling external API Stripe
+[2026-03-13T00:08:12.818Z] , [WARN],  [sys-thread-20],  API - File doc_86.pdf uploaded successfully
+[2026-03-13T00:09:12.818Z] , [INFO],  [sys-thread-11],  Storage - Processing payment TXN-5014 for amount $3597
+[2026-03-13T00:10:12.818Z] , [WARN],  [sys-thread-14],  PaymentGateway - Processing payment TXN-6291 for amount $2501
+[2026-03-13T00:11:12.818Z] , [ERROR],  [sys-thread-8],  API - Timeout while calling external API Twilio
+[2026-03-13T00:12:12.818Z] , [ERROR],  [sys-thread-2],  DB - Database connection established after 365ms
+[2026-03-13T00:13:12.818Z] , [INFO],  [sys-thread-19],  AuthService - Timeout while calling external API Twilio
+[2026-03-13T00:14:12.818Z] , [ERROR],  [sys-thread-6],  API - Failed login attempt for user alice from 192.168.1.1
+[2026-03-13T00:15:12.818Z] , [INFO],  [sys-thread-1],  AuthService - Timeout while calling external API AWS
+[2026-03-13T00:16:12.818Z] , [INFO],  [sys-thread-17],  AuthService - Failed login attempt for user unknown from 8.8.8.8
+[2026-03-13T00:17:12.818Z] , [INFO],  [sys-thread-12],  AuthService - Processing payment TXN-5632 for amount $3104
+[2026-03-13T00:18:12.818Z] , [INFO],  [sys-thread-18],  Storage - Processing payment TXN-7871 for amount $2617
+[2026-03-13T00:19:12.818Z] , [INFO],  [sys-thread-11],  DB - Processing payment TXN-4351 for amount $4869
+[2026-03-13T00:20:12.818Z] , [INFO],  [sys-thread-8],  PaymentGateway - Timeout while calling external API AWS
+[2026-03-13T00:21:12.818Z] , [INFO],  [sys-thread-18],  DB - File doc_21.pdf uploaded successfully
+[2026-03-13T00:22:12.818Z] , [ERROR],  [sys-thread-19],  DB - Processing payment TXN-3012 for amount $3436
+[2026-03-13T00:23:12.818Z] , [INFO],  [sys-thread-18],  Storage - Processing payment TXN-7970 for amount $2918
+[2026-03-13T00:24:12.818Z] , [WARN],  [sys-thread-7],  DB - Timeout while calling external API SendGrid
+[2026-03-13T00:25:12.818Z] , [INFO],  [sys-thread-1],  AuthService - User unknown logged in from 10.0.0.5
+[2026-03-13T00:26:12.818Z] , [INFO],  [sys-thread-9],  API - Failed login attempt for user unknown from 172.16.0.2
+[2026-03-13T00:27:12.818Z] , [INFO],  [sys-thread-17],  PaymentGateway - User alice logged in from 8.8.8.8
+[2026-03-13T00:28:12.818Z] , [INFO],  [sys-thread-12],  DB - File doc_100.pdf uploaded successfully
+[2026-03-13T00:29:12.818Z] , [INFO],  [sys-thread-7],  PaymentGateway - User unknown logged in from 8.8.8.8
+[2026-03-13T00:30:12.818Z] , [ERROR],  [sys-thread-8],  Storage - Processing payment TXN-1379 for amount $2826
+[2026-03-13T00:31:12.818Z] , [ERROR],  [sys-thread-14],  Storage - User system logged in from 192.168.1.1
+[2026-03-13T00:32:12.818Z] , [INFO],  [sys-thread-20],  PaymentGateway - Processing payment TXN-9783 for amount $206
+[2026-03-13T00:33:12.818Z] , [ERROR],  [sys-thread-7],  DB - File doc_1.pdf uploaded successfully
+[2026-03-13T00:34:12.818Z] , [WARN],  [sys-thread-20],  AuthService - File doc_95.pdf uploaded successfully
+[2026-03-13T00:35:12.818Z] , [INFO],  [sys-thread-2],  AuthService - Failed login attempt for user bob from 172.16.0.2
+[2026-03-13T00:36:12.818Z] , [WARN],  [sys-thread-2],  DB - Timeout while calling external API SendGrid
+[2026-03-13T00:37:12.818Z] , [ERROR],  [sys-thread-2],  AuthService - User system logged in from 172.16.0.2
+[2026-03-13T00:38:12.818Z] , [INFO],  [sys-thread-20],  AuthService - Timeout while calling external API Stripe
+[2026-03-13T00:39:12.818Z] , [WARN],  [sys-thread-10],  AuthService - User alice logged in from 172.16.0.2
+[2026-03-13T00:40:12.818Z] , [ERROR],  [sys-thread-13],  AuthService - Processing payment TXN-8405 for amount $2013
+[2026-03-13T00:41:12.818Z] , [ERROR],  [sys-thread-16],  PaymentGateway - File doc_37.pdf uploaded successfully
+[2026-03-13T00:42:12.818Z] , [ERROR],  [sys-thread-20],  AuthService - User admin logged in from 192.168.1.1
+[2026-03-13T00:43:12.818Z] , [INFO],  [sys-thread-13],  API - Database connection lost after 15ms
+[2026-03-13T00:44:12.818Z] , [INFO],  [sys-thread-8],  Storage - User bob logged in from 10.0.0.5
+[2026-03-13T00:45:12.818Z] , [INFO],  [sys-thread-12],  API - User unknown logged in from 8.8.8.8
+[2026-03-13T00:46:12.818Z] , [ERROR],  [sys-thread-8],  DB - Timeout while calling external API Stripe
+[2026-03-13T00:47:12.818Z] , [INFO],  [sys-thread-4],  Storage - Database connection lost after 202ms
+[2026-03-13T00:48:12.818Z] , [ERROR],  [sys-thread-19],  Storage - Timeout while calling external API Stripe
+[2026-03-13T00:49:12.818Z] , [ERROR],  [sys-thread-13],  DB - Processing payment TXN-3159 for amount $1640
+[2026-03-13T00:50:12.818Z] , [INFO],  [sys-thread-13],  PaymentGateway - Database connection lost after 123ms
+[2026-03-13T00:51:12.818Z] , [WARN],  [sys-thread-3],  DB - Failed login attempt for user alice from 10.0.0.5
+[2026-03-13T00:52:12.818Z] , [INFO],  [sys-thread-7],  API - User alice logged in from 172.16.0.2
+[2026-03-13T00:53:12.818Z] , [INFO],  [sys-thread-4],  API - Failed login attempt for user bob from 192.168.1.1
+[2026-03-13T00:54:12.818Z] , [INFO],  [sys-thread-14],  Storage - File doc_43.pdf uploaded successfully
+[2026-03-13T00:55:12.818Z] , [WARN],  [sys-thread-18],  API - User admin logged in from 192.168.1.1
+[2026-03-13T00:56:12.818Z] , [INFO],  [sys-thread-14],  DB - Timeout while calling external API AWS
+[2026-03-13T00:57:12.818Z] , [ERROR],  [sys-thread-17],  Storage - File doc_85.pdf uploaded successfully
+[2026-03-13T00:58:12.818Z] , [INFO],  [sys-thread-10],  DB - User admin logged in from 172.16.0.2
+[2026-03-13T00:59:12.818Z] , [INFO],  [sys-thread-17],  DB - Processing payment TXN-9912 for amount $597
+[2026-03-13T01:00:12.818Z] , [INFO],  [sys-thread-3],  AuthService - Timeout while calling external API AWS
+[2026-03-13T01:01:12.818Z] , [INFO],  [sys-thread-3],  AuthService - Processing payment TXN-5938 for amount $899
+[2026-03-13T01:02:12.818Z] , [ERROR],  [sys-thread-13],  Storage - User alice logged in from 8.8.8.8
+[2026-03-13T01:03:12.818Z] , [INFO],  [sys-thread-2],  API - File doc_24.pdf uploaded successfully
+[2026-03-13T01:04:12.818Z] , [INFO],  [sys-thread-8],  AuthService - Timeout while calling external API Stripe
+[2026-03-13T01:05:12.818Z] , [INFO],  [sys-thread-17],  DB - Processing payment TXN-1776 for amount $681
+[2026-03-13T01:06:12.818Z] , [INFO],  [sys-thread-10],  Storage - Timeout while calling external API Stripe
+[2026-03-13T01:07:12.818Z] , [INFO],  [sys-thread-19],  DB - Database connection lost after 56ms
+[2026-03-13T01:08:12.818Z] , [INFO],  [sys-thread-3],  DB - Processing payment TXN-8974 for amount $1415
+[2026-03-13T01:09:12.818Z] , [ERROR],  [sys-thread-8],  DB - File doc_32.pdf uploaded successfully
+[2026-03-13T01:10:12.818Z] , [ERROR],  [sys-thread-12],  PaymentGateway - Processing payment TXN-9000 for amount $4472
+[2026-03-13T01:11:12.818Z] , [INFO],  [sys-thread-6],  API - Processing payment TXN-8318 for amount $4039
+[2026-03-13T01:12:12.818Z] , [INFO],  [sys-thread-16],  DB - Database connection retry after 305ms
+[2026-03-13T01:13:12.818Z] , [INFO],  [sys-thread-16],  DB - Processing payment TXN-2686 for amount $2800
+[2026-03-13T01:14:12.818Z] , [ERROR],  [sys-thread-11],  Storage - User admin logged in from 192.168.1.1
+[2026-03-13T01:15:12.818Z] , [INFO],  [sys-thread-10],  DB - Timeout while calling external API Twilio
+[2026-03-13T01:16:12.818Z] , [WARN],  [sys-thread-7],  AuthService - Timeout while calling external API SendGrid
+[2026-03-13T01:17:12.818Z] , [WARN],  [sys-thread-16],  AuthService - Timeout while calling external API Twilio
+[2026-03-13T01:18:12.818Z] , [INFO],  [sys-thread-19],  AuthService - Failed login attempt for user alice from 8.8.8.8
+[2026-03-13T01:19:12.818Z] , [WARN],  [sys-thread-11],  Storage - Failed login attempt for user system from 10.0.0.5
+[2026-03-13T01:20:12.818Z] , [INFO],  [sys-thread-10],  DB - User bob logged in from 192.168.1.1
+[2026-03-13T01:21:12.818Z] , [WARN],  [sys-thread-14],  DB - Failed login attempt for user system from 192.168.1.1
+[2026-03-13T01:22:12.818Z] , [WARN],  [sys-thread-18],  DB - Database connection lost after 147ms
+[2026-03-13T01:23:12.818Z] , [INFO],  [sys-thread-19],  PaymentGateway - User unknown logged in from 192.168.1.1
+[2026-03-13T01:24:12.818Z] , [INFO],  [sys-thread-9],  API - File doc_28.pdf uploaded successfully
+[2026-03-13T01:25:12.818Z] , [ERROR],  [sys-thread-11],  AuthService - Processing payment TXN-3429 for amount $3790
+[2026-03-13T01:26:12.818Z] , [WARN],  [sys-thread-12],  DB - File doc_86.pdf uploaded successfully
+[2026-03-13T01:27:12.818Z] , [ERROR],  [sys-thread-18],  DB - Processing payment TXN-3829 for amount $3196
+[2026-03-13T01:28:12.818Z] , [INFO],  [sys-thread-16],  API - File doc_79.pdf uploaded successfully
+[2026-03-13T01:29:12.818Z] , [ERROR],  [sys-thread-13],  Storage - Timeout while calling external API Twilio
+[2026-03-13T01:30:12.818Z] , [ERROR],  [sys-thread-2],  AuthService - Database connection established after 273ms
+[2026-03-13T01:31:12.818Z] , [INFO],  [sys-thread-1],  API - File doc_32.pdf uploaded successfully
+[2026-03-13T01:32:12.818Z] , [WARN],  [sys-thread-3],  AuthService - Timeout while calling external API Twilio
+[2026-03-13T01:33:12.818Z] , [WARN],  [sys-thread-18],  PaymentGateway - Database connection established after 158ms
+[2026-03-13T01:34:12.818Z] , [INFO],  [sys-thread-10],  API - Timeout while calling external API Stripe
+[2026-03-13T01:35:12.818Z] , [INFO],  [sys-thread-9],  Storage - User unknown logged in from 192.168.1.1
+[2026-03-13T01:36:12.818Z] , [INFO],  [sys-thread-17],  AuthService - Failed login attempt for user system from 8.8.8.8
+[2026-03-13T01:37:12.818Z] , [INFO],  [sys-thread-19],  API - Failed login attempt for user alice from 8.8.8.8
+[2026-03-13T01:38:12.818Z] , [WARN],  [sys-thread-15],  DB - Timeout while calling external API Twilio
+[2026-03-13T01:39:12.818Z] , [ERROR],  [sys-thread-10],  Storage - Failed login attempt for user bob from 192.168.1.1
+[2026-03-13T01:40:12.818Z] , [INFO],  [sys-thread-11],  AuthService - Timeout while calling external API SendGrid
+[2026-03-13T01:41:12.818Z] , [INFO],  [sys-thread-16],  Storage - Database connection established after 290ms
+[2026-03-13T01:42:12.818Z] , [INFO],  [sys-thread-19],  Storage - User admin logged in from 192.168.1.1
+[2026-03-13T01:43:12.818Z] , [WARN],  [sys-thread-6],  PaymentGateway - Failed login attempt for user admin from 192.168.1.1
+[2026-03-13T01:44:12.818Z] , [WARN],  [sys-thread-5],  PaymentGateway - User bob logged in from 8.8.8.8
+[2026-03-13T01:45:12.818Z] , [INFO],  [sys-thread-11],  DB - User bob logged in from 172.16.0.2
+[2026-03-13T01:46:12.818Z] , [INFO],  [sys-thread-6],  Storage - Database connection established after 33ms
+[2026-03-13T01:47:12.818Z] , [INFO],  [sys-thread-2],  DB - File doc_68.pdf uploaded successfully
+[2026-03-13T01:48:12.818Z] , [WARN],  [sys-thread-1],  AuthService - Processing payment TXN-4521 for amount $4488
+[2026-03-13T01:49:12.818Z] , [INFO],  [sys-thread-11],  AuthService - Processing payment TXN-1990 for amount $4213
+[2026-03-13T01:50:12.818Z] , [WARN],  [sys-thread-19],  AuthService - Timeout while calling external API AWS
+[2026-03-13T01:51:12.818Z] , [INFO],  [sys-thread-12],  AuthService - File doc_84.pdf uploaded successfully
+[2026-03-13T01:52:12.818Z] , [ERROR],  [sys-thread-10],  API - User alice logged in from 192.168.1.1
+[2026-03-13T01:53:12.818Z] , [INFO],  [sys-thread-10],  AuthService - Timeout while calling external API AWS
+[2026-03-13T01:54:12.818Z] , [INFO],  [sys-thread-4],  AuthService - File doc_67.pdf uploaded successfully
+[2026-03-13T01:55:12.818Z] , [INFO],  [sys-thread-18],  DB - Timeout while calling external API AWS
+[2026-03-13T01:56:12.818Z] , [WARN],  [sys-thread-19],  PaymentGateway - User unknown logged in from 192.168.1.1
+[2026-03-13T01:57:12.818Z] , [INFO],  [sys-thread-6],  API - Failed login attempt for user admin from 10.0.0.5
+[2026-03-13T01:58:12.818Z] , [INFO],  [sys-thread-8],  Storage - User admin logged in from 8.8.8.8
+[2026-03-13T01:59:12.818Z] , [WARN],  [sys-thread-6],  Storage - Processing payment TXN-8346 for amount $2281
+[2026-03-13T02:00:12.818Z] , [INFO],  [sys-thread-9],  AuthService - Failed login attempt for user system from 8.8.8.8
+[2026-03-13T02:01:12.818Z] , [INFO],  [sys-thread-18],  PaymentGateway - Processing payment TXN-1531 for amount $2668
+[2026-03-13T02:02:12.818Z] , [INFO],  [sys-thread-15],  DB - Processing payment TXN-3989 for amount $210
+[2026-03-13T02:03:12.818Z] , [ERROR],  [sys-thread-7],  PaymentGateway - Failed login attempt for user admin from 8.8.8.8
+[2026-03-13T02:04:12.818Z] , [INFO],  [sys-thread-7],  PaymentGateway - User unknown logged in from 8.8.8.8
+[2026-03-13T02:05:12.818Z] , [INFO],  [sys-thread-16],  Storage - File doc_39.pdf uploaded successfully
+[2026-03-13T02:06:12.818Z] , [WARN],  [sys-thread-1],  PaymentGateway - File doc_93.pdf uploaded successfully
+[2026-03-13T02:07:12.818Z] , [INFO],  [sys-thread-8],  PaymentGateway - File doc_74.pdf uploaded successfully
+[2026-03-13T02:08:12.818Z] , [INFO],  [sys-thread-2],  DB - File doc_8.pdf uploaded successfully
+[2026-03-13T02:09:12.818Z] , [INFO],  [sys-thread-15],  DB - User alice logged in from 8.8.8.8
+[2026-03-13T02:10:12.818Z] , [INFO],  [sys-thread-2],  PaymentGateway - Timeout while calling external API Stripe
+[2026-03-13T02:11:12.818Z] , [INFO],  [sys-thread-6],  PaymentGateway - File doc_68.pdf uploaded successfully
+[2026-03-13T02:12:12.818Z] , [INFO],  [sys-thread-7],  DB - Timeout while calling external API Twilio
+[2026-03-13T02:13:12.818Z] , [INFO],  [sys-thread-13],  DB - Failed login attempt for user alice from 192.168.1.1
+[2026-03-13T02:14:12.818Z] , [ERROR],  [sys-thread-6],  AuthService - Database connection established after 166ms
+[2026-03-13T02:15:12.818Z] , [INFO],  [sys-thread-8],  PaymentGateway - Timeout while calling external API Stripe
+[2026-03-13T02:16:12.818Z] , [INFO],  [sys-thread-4],  PaymentGateway - File doc_12.pdf uploaded successfully
+[2026-03-13T02:17:12.818Z] , [ERROR],  [sys-thread-16],  AuthService - Timeout while calling external API SendGrid
+[2026-03-13T02:18:12.818Z] , [ERROR],  [sys-thread-13],  PaymentGateway - User bob logged in from 192.168.1.1
+[2026-03-13T02:19:12.818Z] , [INFO],  [sys-thread-1],  AuthService - Processing payment TXN-4248 for amount $4600
+[2026-03-13T02:20:12.818Z] , [INFO],  [sys-thread-18],  AuthService - Processing payment TXN-3954 for amount $485
+[2026-03-13T02:21:12.818Z] , [INFO],  [sys-thread-9],  API - Database connection lost after 169ms
+[2026-03-13T02:22:12.818Z] , [INFO],  [sys-thread-16],  API - User alice logged in from 10.0.0.5
+[2026-03-13T02:23:12.818Z] , [INFO],  [sys-thread-7],  Storage - Failed login attempt for user admin from 172.16.0.2
+[2026-03-13T02:24:12.818Z] , [ERROR],  [sys-thread-13],  Storage - Processing payment TXN-5599 for amount $1765
+[2026-03-13T02:25:12.818Z] , [INFO],  [sys-thread-8],  DB - Failed login attempt for user unknown from 10.0.0.5
+[2026-03-13T02:26:12.818Z] , [INFO],  [sys-thread-18],  API - User admin logged in from 172.16.0.2
+[2026-03-13T02:27:12.818Z] , [INFO],  [sys-thread-8],  DB - Failed login attempt for user admin from 192.168.1.1
+[2026-03-13T02:28:12.818Z] , [ERROR],  [sys-thread-9],  API - File doc_88.pdf uploaded successfully
+[2026-03-13T02:29:12.818Z] , [ERROR],  [sys-thread-3],  AuthService - Processing payment TXN-2405 for amount $1228
+[2026-03-13T02:30:12.818Z] , [WARN],  [sys-thread-13],  PaymentGateway - Timeout while calling external API Stripe
+[2026-03-13T02:31:12.818Z] , [WARN],  [sys-thread-9],  PaymentGateway - File doc_10.pdf uploaded successfully
+[2026-03-13T02:32:12.818Z] , [INFO],  [sys-thread-6],  API - Failed login attempt for user bob from 172.16.0.2
+[2026-03-13T02:33:12.818Z] , [INFO],  [sys-thread-19],  API - Database connection lost after 480ms
+[2026-03-13T02:34:12.818Z] , [WARN],  [sys-thread-18],  Storage - Failed login attempt for user system from 192.168.1.1
+[2026-03-13T02:35:12.818Z] , [INFO],  [sys-thread-18],  AuthService - Timeout while calling external API SendGrid
